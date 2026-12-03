@@ -91,6 +91,7 @@
     dados.faixas.forEach(function (f) {
       html += '<a href="' + linkFaixa(f) + '"' + (rotaFaixa === f.id ? ' aria-current="page"' : '') + '>' + esc(f.nome) + '</a>';
     });
+    html += '<a href="#/fundamentos"' + (rotaFaixa === 'fundamentos' ? ' aria-current="page"' : '') + '>Fundamentos</a>';
     menu.innerHTML = html;
   }
   menuBotao.addEventListener('click', function () {
@@ -140,6 +141,7 @@
       '<div class="eixo"><span class="eixo-nome">faz</span><h3>O que ela vive no culto</h3><p>Ortopraxia: um gesto, uma oração, uma atitude que ela pratica ali mesmo.</p></div>' +
       '<div class="eixo"><span class="eixo-nome">ama</span><h3>O que ela sente por Jesus</h3><p>Ortopatia: o afeto e a confiança que nascem quando ela conhece quem Ele é.</p></div>' +
       '</div><div class="faixa-jesus"><strong>tudo aponta para Jesus</strong><span>Cada ministração tem uma conexão com Cristo, e a mesma verdade volta mais funda a cada faixa, como uma espiral que cresce.</span></div>' +
+      '<p class="mais-fundo"><a class="botao botao-secundario" href="#/fundamentos">Entenda por que fazemos assim →</a></p>' +
       '</div></section>' +
 
       '<section id="faixas" class="secao"><div class="largura">' +
@@ -275,6 +277,21 @@
       '</div></aside></div></section>';
   }
 
+  // ---------- fundamentos (conteúdo em fundamentos.html) ----------
+  var fundamentosHtml = null;
+  function telaFundamentos() {
+    montarMenu('fundamentos');
+    fecharMenu();
+    document.title = 'Fundamentos · Currículo SuperKids 2027–2028';
+    function mostrar() { main.innerHTML = '<div class="fundamentos">' + fundamentosHtml + '</div>'; window.scrollTo(0, 0); }
+    if (fundamentosHtml !== null) return mostrar();
+    main.innerHTML = '<p class="carregando">Carregando…</p>';
+    fetch('fundamentos.html', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (t) { fundamentosHtml = t; if ((location.hash || '').indexOf('#/fundamentos') === 0) mostrar(); })
+      .catch(function () { main.innerHTML = '<p class="aviso">Não foi possível carregar esta página agora. <a href="#/">Voltar ao início</a></p>'; });
+  }
+
   // ---------- rotas ----------
   function render() {
     var h = location.hash || '#/';
@@ -285,6 +302,9 @@
       if (f && partes[2] === 'serie' && partes[3]) {
         s = f.series.filter(function (x) { return chaveSerie(x) === partes[3]; })[0];
       }
+    } else if (partes[0] === 'fundamentos') {
+      telaFundamentos();
+      return;
     } else if (partes[0] && partes[0] !== '' && document.getElementById(partes[0])) {
       return; // âncora dentro da página
     }
