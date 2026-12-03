@@ -242,8 +242,8 @@ h1,h2,h3{margin:0}
 .peca img{display:block;width:100%;border-radius:14px}
 .peca figcaption{margin-top:8px;text-align:center;font-family:Folks,Poppins,sans-serif;font-weight:700;font-size:15px;color:#7A5A2E}
 .peca-grande{flex:0 1 420px}
-.fund-hero-texto{max-width:860px}
-.infografico{margin-top:40px}
+.fund-hero-grade>.fund-hero-texto{flex:1 1 420px}
+.infografico{flex:1 1 420px;margin:0}
 .infografico .peca{display:block;padding:12px;transition:transform .12s}
 .infografico .peca:hover{transform:translateY(-2px)}
 .infografico figcaption{margin-top:12px;font-size:14px;color:var(--tinta-suave);text-align:center}
