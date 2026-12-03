@@ -106,18 +106,18 @@
       var alturas = ['clamp(70px,8.5vw,120px)', 'clamp(110px,13vw,190px)', 'clamp(150px,18vw,260px)', 'clamp(190px,23vw,330px)', 'clamp(230px,28vw,400px)'];
       return '<a class="degrau" href="' + linkFaixa(f) + '" aria-label="' + esc(f.nome + ', ' + f.idade) + '">' +
         '<span class="degrau-selos">' + selos(f.id, '') + '</span>' +
-        '<span class="degrau-barra" style="background:' + v.barra + ';height:' + (alturas[i] || alturas[4]) + '"><span' +
-        (v.escuro ? ' style="color:#F58345;text-shadow:none"' : '') + '>' + esc(v.verbo) + '</span></span></a>';
+        '<span class="degrau-barra" style="background:' + v.barra + ';height:calc(' + (alturas[i] || alturas[4]) + ' + var(--onda-h))"><span' +
+        (v.escuro ? ' style="color:#F58345;-webkit-text-stroke:0"' : '') + '>' + esc(v.verbo) + '</span></span></a>';
     }).join('');
 
     var cartoes = dados.faixas.map(function (f) {
       var v = visual(f.id);
       return '<a class="cartao-faixa' + (v.escuro ? ' escuro' : '') + '" href="' + linkFaixa(f) + '" style="' + estiloFaixa(f.id) + '">' +
-        '<span class="cartao-faixa-topo">' + selos(f.id, f.nome) + '</span>' +
+        '<span class="cartao-faixa-topo">' + (v.escuro ? img('logo-connect-branco.svg', f.nome, true) : selos(f.id, f.nome)) + '</span>' +
         '<span class="cartao-faixa-corpo">' +
         '<span class="meta">' + esc(f.idade) + ' · ciclo de ' + esc(f.ciclo) + '</span>' +
         '<h3>' + esc(f.nome) + '</h3>' +
-        '<span class="palavra"' + (v.escuro ? ' style="color:#F58345"' : '') + '>' + esc(String(f.palavra).toLowerCase()) + '</span>' +
+        '<span class="palavra">' + esc(String(f.palavra).toLowerCase()) + '</span>' +
         '<p>' + esc(f.marco) + '</p>' +
         '<span class="ver">Ver o programa →</span></span></a>';
     }).join('');
