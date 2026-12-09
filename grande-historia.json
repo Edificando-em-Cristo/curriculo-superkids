@@ -1,5 +1,5 @@
 {
- "_sobre": "A Grande História da Bíblia · SuperKids 2027 (simulação). Mesmo formato do curriculo.json, com atos, pergunta e resposta do catecismo. Edite só este arquivo.",
+ "_sobre": "A Grande História da Bíblia · SuperKids 2027 (simulação). Mesmo formato do curriculo.json, com atos, pergunta e resposta do catecismo. Edite só este arquivo. Berçário e Maternal seguem o currículo por faixas (trilha: faixas), copiados do curriculo.json.",
  "versao": "grande-historia-2027",
  "atualizado_em": "2026-12-08",
  "titulo": "A Grande História da Bíblia",
@@ -42,11 +42,1621 @@
    "textos": "Ap 21–22"
   }
  ],
- "fora_do_projeto": [
-  "Berçário",
-  "Maternal"
- ],
  "faixas": [
+  {
+   "id": "bercario",
+   "nome": "Berçário",
+   "idade": "0 a 1 ano e 11 meses",
+   "palavra": "Pertencimento",
+   "ciclo": "1 ano",
+   "cor": "#009EE3",
+   "selos": [
+    "bercario"
+   ],
+   "marco": "Antes de conhecer, a criança é amada. Antes de crer, ela pertence.",
+   "alvos": {
+    "cre": "Ouve o nome de Deus e de Jesus, ligado ao amor e ao cuidado do dia a dia.",
+    "faz": "Vive a rotina do culto: louvor, Palavra, oração e convivência.",
+    "ama": "Segurança afetiva: associa a igreja a pertencimento e alegria."
+   },
+   "series": [
+    {
+     "ano": 1,
+     "numero": 1,
+     "titulo": "Quem Fez?",
+     "ideia_sintese": "Deus fez você de um modo especial",
+     "versiculo": "Sl 139:14",
+     "ancora": null,
+     "inicio": "2027-02-07",
+     "fim": "2027-03-07",
+     "mensagem_abertura": "Nas próximas cinco semanas, o Berçário vai brincar de perguntar \"Quem fez?\". A resposta é sempre a mesma: Deus fez! Fez você, as aves, os bichos do mato, do mar e de casa. Versículo: Sl 139:14. Em casa, aponte o que aparecer pela frente e pergunte com alegria: \"Quem fez?\".",
+     "ministracoes": [
+      {
+       "semana": 1,
+       "data": "2027-02-07",
+       "titulo": "Quem Fez? Você e Eu",
+       "afirmacao": "Deus me fez de um modo especial",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, por quem tudo foi feito (Jo 1:3)",
+       "para_casa": "Diante do espelho, toque os olhos, o nariz e as mãos do bebê dizendo: \"Quem fez você? Deus fez!\".",
+       "recursos": "Bíblia, chocalhos, espelho, violão, fantoche de palito"
+      },
+      {
+       "semana": 2,
+       "data": "2027-02-14",
+       "titulo": "Quem Fez? As Aves",
+       "afirmacao": "Deus é o criador e nosso Pai",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "O Pai que cuida das aves cuida mais de nós (Mt 6:26)",
+       "para_casa": "Se vir um passarinho na janela ou no passeio, aponte e pergunte: \"Quem fez o passarinho? Deus fez!\".",
+       "recursos": "Pelúcias de pato, galinha e pássaro; kit de cartões"
+      },
+      {
+       "semana": 3,
+       "data": "2027-02-21",
+       "titulo": "Quem Fez? Os Animais Selvagens",
+       "afirmacao": "Deus é o criador e nosso Pai",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, criador de toda criatura (Cl 1:16)",
+       "para_casa": "Num livro ou brinquedo de bichos, imite o leão e a girafa e repita: \"Quem fez? Deus fez!\".",
+       "recursos": "Bichos de borracha: leão, elefante, girafa"
+      },
+      {
+       "semana": 4,
+       "data": "2027-02-28",
+       "titulo": "Quem Fez? Os Animais Aquáticos",
+       "afirmacao": "Deus é o criador e nosso Pai",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo chama pescadores de homens (Mt 4:19)",
+       "para_casa": "Na hora do banho, brinque com um peixinho de borracha: \"Quem fez os peixes? Deus fez!\".",
+       "recursos": "Bichos de borracha: peixe, tartaruga, siri"
+      },
+      {
+       "semana": 5,
+       "data": "2027-03-07",
+       "titulo": "Quem Fez? Os Animais Domésticos",
+       "afirmacao": "Deus é o criador e nosso Pai",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, em quem toda família tem nome (Ef 3:15)",
+       "para_casa": "Se tiver um bichinho em casa ou no vizinho, mostre ao bebê e agradeça: \"Obrigado, Deus, pelos animais\".",
+       "recursos": "Bichos de borracha: cachorro, gato"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 2,
+     "titulo": "Alô, Deus!",
+     "ideia_sintese": "Deus fala com a gente e podemos ouvir a Sua voz",
+     "versiculo": "1 Sm 3:9",
+     "ancora": null,
+     "inicio": "2027-03-14",
+     "fim": "2027-04-04",
+     "mensagem_abertura": "Começa a série \"Alô, Deus!\". Em quatro semanas, o bebê vai descobrir que Deus fala com a gente e também nos ouve. Versículo: 1 Sm 3:9. Em casa, crie pequenos momentos de silêncio e de conversa: o bebê aprende a ouvir a voz de Deus ouvindo a sua voz com carinho.",
+     "ministracoes": [
+      {
+       "semana": 6,
+       "data": "2027-03-14",
+       "titulo": "Alô, Deus! Ouvir a Voz de Deus",
+       "afirmacao": "Deus nos ama e fala com a gente",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo chama cada um pelo nome (Jo 10:3)",
+       "para_casa": "Fale baixinho e com carinho perto do bebê e diga: \"Deus também fala com a gente, porque nos ama\".",
+       "recursos": "Bíblia, chocalhos, telefone de brinquedo, ilustração de Samuel, rolinho/fone"
+      },
+      {
+       "semana": 7,
+       "data": "2027-03-21",
+       "titulo": "Alô, Deus! Os Sons dos Animais",
+       "afirmacao": "Deus fala com a gente, assim como reconhecemos vozes",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é a Palavra (Jo 1:1)",
+       "para_casa": "Imite sons de animais e veja o bebê reconhecer. Diga: \"Você conhece a minha voz. Deus também fala com a gente\".",
+       "recursos": "Cartões de animais da série anterior, rolinho"
+      },
+      {
+       "semana": 8,
+       "data": "2027-03-28",
+       "titulo": "Alô, Deus! Ouvindo no Silêncio",
+       "afirmacao": "Deus fala em voz mansa e delicada",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "O sussurro a Elias, eco de Cristo que fala suavemente",
+       "para_casa": "Faça um momento de silêncio antes de dormir, com luz baixa e uma oração bem curta e mansa.",
+       "recursos": "Rolinho, ambiente silencioso"
+      },
+      {
+       "semana": 9,
+       "data": "2027-04-04",
+       "titulo": "Alô, Deus! Deus Ouve a Gente",
+       "afirmacao": "Deus ouve quando eu falo com Ele",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo ouve todo clamor (Sl 116:1-2)",
+       "para_casa": "Quando o bebê balbuciar, responda com alegria e diga: \"Deus também ouve você quando você fala\".",
+       "recursos": "Rolinho, oração guiada com os pais"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 3,
+     "titulo": "Conhecendo o Mundo",
+     "ideia_sintese": "Deus fez um mundo lindo para eu descobrir com os meus sentidos",
+     "versiculo": "Gn 1:31",
+     "ancora": null,
+     "inicio": "2027-04-11",
+     "fim": "2027-05-09",
+     "mensagem_abertura": "Na série \"Conhecendo o Mundo\", cada domingo é um sentido: ver, ouvir, cheirar, tocar e provar. Tudo o que Deus fez é bom e foi feito para o bebê descobrir. Versículo: Gn 1:31. Em casa, nomeie as coisas que ele explora e diga: \"Foi Deus que fez!\".",
+     "ministracoes": [
+      {
+       "semana": 10,
+       "data": "2027-04-11",
+       "titulo": "Eu Vejo: Cores da Criação",
+       "afirmacao": "Com os meus olhos vejo o que Deus criou",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, criador de todas as cores e formas (Cl 1:16)",
+       "para_casa": "Mostre objetos coloridos e nomeie as cores: \"O céu azul, a folha verde. Foi Deus que fez!\".",
+       "recursos": "Peixinhos de plástico coloridos, espelho"
+      },
+      {
+       "semana": 11,
+       "data": "2027-04-18",
+       "titulo": "Eu Escuto: Sons das Aves",
+       "afirmacao": "Com os meus ouvidos ouço a criação de Deus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, o Verbo que fala (Jo 1:1)",
+       "para_casa": "Abra a janela de manhã para ouvir os passarinhos e diga: \"Escuta! Deus fez os passarinhos cantarem\".",
+       "recursos": "Chocalho artesanal, cartões das aves"
+      },
+      {
+       "semana": 12,
+       "data": "2027-04-25",
+       "titulo": "Eu Sinto o Cheiro",
+       "afirmacao": "Com o meu nariz sinto o cheiro da criação de Deus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é aroma agradável (2 Co 2:15)",
+       "para_casa": "Deixe o bebê cheirar uma flor ou uma fruta e diga: \"Que cheiro bom! Foi Deus que fez\".",
+       "recursos": "Sabonete; banho como momento devocional"
+      },
+      {
+       "semana": 13,
+       "data": "2027-05-02",
+       "titulo": "Eu Sinto o Toque",
+       "afirmacao": "Com o meu corpo sinto o carinho que Deus deu",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo toca e cura (Mc 1:41)",
+       "para_casa": "Faça carinho nas mãos e nos pés do bebê dizendo: \"Deus deu esse carinho para você sentir\".",
+       "recursos": "Massagem, sol, contato físico"
+      },
+      {
+       "semana": 14,
+       "data": "2027-05-09",
+       "titulo": "Eu Provo",
+       "afirmacao": "Com a boca provo o alimento que Deus deu",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, o pão da vida (Jo 6:35)",
+       "para_casa": "Na hora de comer uma fruta, agradeça junto: \"Obrigado, Deus, pela comida gostosa\".",
+       "recursos": "Momento da alimentação"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 4,
+     "titulo": "Oba, Jesus Me Ama!",
+     "ideia_sintese": "Jesus me ama, e eu posso conhecer esse amor em cada momento do dia",
+     "versiculo": "1 Jo 4:8b",
+     "ancora": null,
+     "inicio": "2027-05-16",
+     "fim": "2027-06-13",
+     "mensagem_abertura": "A série \"Oba, Jesus Me Ama!\" mostra, em cinco semanas, o amor de Jesus em cada parte do dia: quando o bebê come, brinca, fica doente ou sente medo. Versículo: 1 Jo 4:8. Em casa, junte o nome de Jesus aos cuidados de todo dia: \"Jesus te ama!\" na hora do banho, da comida e do colo.",
+     "ministracoes": [
+      {
+       "semana": 15,
+       "data": "2027-05-16",
+       "titulo": "Jesus Me Cura",
+       "afirmacao": "Quando fico doente, Jesus pode me curar",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo cura: \"Talita, levante!\" (Mc 5:41)",
+       "para_casa": "Se o bebê estiver dodói, ore com a mão sobre ele: \"Jesus, cuida dele e cura\". Mesmo bem, faça a oração de cuidado.",
+       "recursos": "Bíblia, chocalhos, boneca, band-aid, visuais"
+      },
+      {
+       "semana": 16,
+       "data": "2027-05-23",
+       "titulo": "Jesus Me Dá o Alimento",
+       "afirmacao": "Jesus cuida das minhas necessidades básicas",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo multiplica pães e peixes (Mt 14:19)",
+       "para_casa": "Antes de cada refeição, segure a mãozinha e diga: \"Obrigado, Jesus, pela comida\".",
+       "recursos": "Cesto de vime, pão e peixe de feltro"
+      },
+      {
+       "semana": 17,
+       "data": "2027-05-30",
+       "titulo": "Jesus Me Deixa Feliz",
+       "afirmacao": "Estar com Jesus deixa o meu coração feliz",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo e as crianças (Mc 10:14)",
+       "para_casa": "Numa brincadeira bem alegre, cante o nome de Jesus e diga: \"Jesus deixa você feliz!\".",
+       "recursos": "Espelho, brincadeira com expressões"
+      },
+      {
+       "semana": 18,
+       "data": "2027-06-06",
+       "titulo": "Jesus Me Tira o Medo",
+       "afirmacao": "Com Jesus, não preciso ter medo",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo acalma a tempestade (Mc 4:39)",
+       "para_casa": "Se ele se assustar com algum barulho, pegue no colo e diga: \"Jesus está aqui, não precisa ter medo\".",
+       "recursos": "Pano azul, mantinha, abraço"
+      },
+      {
+       "semana": 19,
+       "data": "2027-06-13",
+       "titulo": "Jesus É Meu Amigo",
+       "afirmacao": "Jesus está comigo em todos os momentos",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo não nos deixa nem abandona (Hb 13:5)",
+       "para_casa": "Ao levar o bebê para cada canto da casa, diga: \"Jesus está com você aqui também\".",
+       "recursos": "Fotos da família, coração de pelúcia"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 5,
+     "titulo": "Deus Cuida de Mim",
+     "ideia_sintese": "O Senhor é o meu pastor: Deus cuida de mim em tudo",
+     "versiculo": "Sl 23:1",
+     "ancora": null,
+     "inicio": "2027-06-20",
+     "fim": "2027-07-18",
+     "mensagem_abertura": "Começa \"Deus Cuida de Mim\", sobre o Bom Pastor. Em cinco domingos, o bebê vai ouvir que Deus dá alimento, mostra o caminho, protege e cuida com carinho. Versículo: Sl 23:1. Em casa, repita o versículo nos momentos de cuidado: cada colo seu é uma imagem do cuidado de Deus.",
+     "ministracoes": [
+      {
+       "semana": 20,
+       "data": "2027-06-20",
+       "titulo": "Deus Me Dá o Alimento",
+       "afirmacao": "Deus é o meu Pastor e me dá tudo que preciso",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo, o Bom Pastor que alimenta (Jo 10:11; 6:35)",
+       "para_casa": "Na hora da mamadeira ou da papinha, diga: \"O Senhor é o meu pastor, Ele me dá tudo de que preciso\".",
+       "recursos": "Bíblia, fantoche de ovelha, boneco de Jesus, folhas verdes"
+      },
+      {
+       "semana": 21,
+       "data": "2027-06-27",
+       "titulo": "Deus Me Ensina o Caminho",
+       "afirmacao": "Deus é o meu Pastor e me ensina o caminho seguro",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é o caminho (Jo 14:6)",
+       "para_casa": "Num passeio, segure a mão dele ou leve no colo e diga: \"Deus mostra o caminho seguro\".",
+       "recursos": "Lixa grossa, almofada, ovelha, boneco de Jesus"
+      },
+      {
+       "semana": 22,
+       "data": "2027-07-04",
+       "titulo": "Deus Me Protege do Perigo",
+       "afirmacao": "Deus é o meu Pastor e me protege",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo protege as suas ovelhas (Jo 10:28)",
+       "para_casa": "Quando proteger o bebê de algo, como uma quina ou um degrau, diga: \"Deus também protege você\".",
+       "recursos": "Caixa escura, TNT, ovelha, boneco de Jesus"
+      },
+      {
+       "semana": 23,
+       "data": "2027-07-11",
+       "titulo": "Deus Me Limpa",
+       "afirmacao": "Deus é o meu Pastor e cuida de mim com carinho",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo nos purifica (1 Jo 1:9)",
+       "para_casa": "Na hora do banho ou da troca, diga com carinho: \"Deus cuida de você assim, com amor\".",
+       "recursos": "Pinça, bolinha escura, sabonete, trapo sujo"
+      },
+      {
+       "semana": 24,
+       "data": "2027-07-18",
+       "titulo": "Deus Me Protege da Chuva",
+       "afirmacao": "Deus cuida de mim em todas as situações",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é nosso abrigo (Sl 91:1-2)",
+       "para_casa": "Em dia de chuva, olhem pela janela, bem quentinhos, e digam: \"Deus cuida da gente em todo tempo\".",
+       "recursos": "Guarda-chuva, borrifador de água"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 6,
+     "titulo": "Eu Amo a Casa de Deus!",
+     "ideia_sintese": "A igreja é a casa de Deus, e eu faço parte dela",
+     "versiculo": "Sl 122:1",
+     "ancora": null,
+     "inicio": "2027-07-25",
+     "fim": "2027-08-15",
+     "mensagem_abertura": "A série \"Eu Amo a Casa de Deus!\" ajuda o bebê a se sentir em casa na igreja: ali a gente ora, louva e tem amigos. Versículo: Sl 122:1. Em casa, fale da igreja com alegria antes de domingo e mostre fotos das pessoas que cuidam dele lá.",
+     "ministracoes": [
+      {
+       "semana": 25,
+       "data": "2027-07-25",
+       "titulo": "Quem Está na Casa de Deus?",
+       "afirmacao": "A igreja é a casa de Deus e eu faço parte dela",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo presente onde dois ou três se reúnem (Mt 18:20)",
+       "para_casa": "Mostre fotos de pessoas da igreja e diga o nome de cada uma: \"Essa é a família de Deus\".",
+       "recursos": "Cesta/casinha, bonecos de família, coração de pelúcia, espelho"
+      },
+      {
+       "semana": 26,
+       "data": "2027-08-01",
+       "titulo": "Na Casa de Deus Nós Oramos",
+       "afirmacao": "Na casa de Deus conversamos com Ele",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo ensina a orar (Mt 6:9)",
+       "para_casa": "Faça uma oração curtinha, de mãos dadas, como no culto.",
+       "recursos": "Imagens de famílias orando, bola macia"
+      },
+      {
+       "semana": 27,
+       "data": "2027-08-08",
+       "titulo": "Na Casa de Deus Nós Louvamos",
+       "afirmacao": "Na casa de Deus cantamos para Jesus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é digno de todo louvor (Ap 5:12)",
+       "para_casa": "Cante para o bebê uma música do culto com o chocalho ou batendo palmas.",
+       "recursos": "Chocalhos, violão, música-tema"
+      },
+      {
+       "semana": 28,
+       "data": "2027-08-15",
+       "titulo": "Na Casa de Deus Somos Amigos",
+       "afirmacao": "Na casa de Deus temos amigos: a família de Deus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo reúne o seu povo (Jo 17:21)",
+       "para_casa": "Lembre um amiguinho da igreja pelo nome e diga: \"Na casa de Deus temos amigos\".",
+       "recursos": "Bonecos, interação entre bebês"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 7,
+     "titulo": "Jesus Nasceu!",
+     "ideia_sintese": "Jesus nasceu e é o maior presente de Deus para mim",
+     "versiculo": "Lc 2:11",
+     "ancora": "Natal",
+     "inicio": "2027-08-22",
+     "fim": "2027-09-12",
+     "mensagem_abertura": "Chegou a série de Natal, \"Jesus Nasceu!\". Em quatro semanas, o bebê vai ouvir que Jesus é o maior presente de Deus e que também já foi bebê. Versículo: Lc 2:11. Em casa, use o presépio ou um bonequinho para contar a história e cante músicas de Natal com o nome de Jesus.",
+     "ministracoes": [
+      {
+       "semana": 29,
+       "data": "2027-08-22",
+       "titulo": "Um Bebê Especial Estava Chegando",
+       "afirmacao": "Deus preparou uma surpresa de amor para o mundo",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Encarnação: Deus se faz criança como eu",
+       "para_casa": "Mostre um presente embrulhado e diga: \"Deus preparou um presente para o mundo: Jesus!\".",
+       "recursos": ""
+      },
+      {
+       "semana": 30,
+       "data": "2027-08-29",
+       "titulo": "Jesus Nasceu! Que Alegria!",
+       "afirmacao": "Jesus nasceu para ser meu Salvador e amigo",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo Emanuel, Deus conosco (Mt 1:23)",
+       "para_casa": "Cante \"Jesus nasceu\" com alegria e bata palmas com o bebê.",
+       "recursos": ""
+      },
+      {
+       "semana": 31,
+       "data": "2027-09-05",
+       "titulo": "Os Pastores Foram Ver o Bebê",
+       "afirmacao": "A notícia de Jesus é boa demais para guardar",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo anunciado pelos anjos, alegria para todos",
+       "para_casa": "Conte para alguém da família, na frente do bebê, que Jesus nasceu. Notícia boa a gente compartilha.",
+       "recursos": ""
+      },
+      {
+       "semana": 32,
+       "data": "2027-09-12",
+       "titulo": "Jesus Foi Bebê Como Eu",
+       "afirmacao": "Jesus entende o que sinto porque também foi bebê",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo cresceu como eu (Lc 2:40)",
+       "para_casa": "Mostre uma foto do bebê ainda mais novinho e diga: \"Jesus também foi bebê como você\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 8,
+     "titulo": "Jesus Está Vivo!",
+     "ideia_sintese": "Jesus morreu e ressuscitou, e isso faz tudo diferente",
+     "versiculo": "Jo 11:25",
+     "ancora": "Páscoa",
+     "inicio": "2027-09-19",
+     "fim": "2027-10-03",
+     "mensagem_abertura": "Na série de Páscoa, \"Jesus Está Vivo!\", o bebê vai ouvir que Jesus nos ama muito, que Ele está vivo e que nunca nos deixa. Versículo: Jo 11:25. Em casa, repita com alegria \"Jesus está vivo!\" e faça uma oração curta pelo nome do seu filho.",
+     "ministracoes": [
+      {
+       "semana": 33,
+       "data": "2027-09-19",
+       "titulo": "Jesus Ama a Gente Muito",
+       "afirmacao": "Jesus deu tudo por amor a mim",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "A cruz como amor supremo (Jo 3:16)",
+       "para_casa": "Dê um abraço apertado e diga: \"Jesus ama você muito, muito, muito!\".",
+       "recursos": ""
+      },
+      {
+       "semana": 34,
+       "data": "2027-09-26",
+       "titulo": "Jesus Está Vivo!",
+       "afirmacao": "Jesus está vivo e posso falar com Ele hoje",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Ressurreição: a maior notícia do mundo",
+       "para_casa": "Diga com alegria \"Jesus está vivo!\" e faça uma oração curta pelo nome do bebê.",
+       "recursos": ""
+      },
+      {
+       "semana": 35,
+       "data": "2027-10-03",
+       "titulo": "Jesus Nunca Me Abandona",
+       "afirmacao": "Jesus prometeu ficar comigo para sempre",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo não nos abandona (Mt 28:20)",
+       "para_casa": "Antes de dormir, diga baixinho: \"Jesus fica com você, nunca vai embora\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 9,
+     "titulo": "Quem É Jesus?",
+     "ideia_sintese": "Jesus é Deus que veio me visitar, e continua aqui",
+     "versiculo": "Jo 14:9",
+     "ancora": null,
+     "inicio": "2027-10-10",
+     "fim": "2027-10-31",
+     "mensagem_abertura": "A série \"Quem É Jesus?\" apresenta Jesus como alguém real, que estava com Deus desde o começo e veio nos visitar por amor. Versículo: Jo 14:9. Em casa, mostre a imagem de Jesus da Bíblia infantil e diga: \"Jesus é de verdade e cuida de você\".",
+     "ministracoes": [
+      {
+       "semana": 36,
+       "data": "2027-10-10",
+       "titulo": "Jesus É Real",
+       "afirmacao": "Jesus não é uma história, é uma pessoa real",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo como pessoa histórica real",
+       "para_casa": "Mostre Jesus na Bíblia infantil e diga: \"Jesus é de verdade\".",
+       "recursos": ""
+      },
+      {
+       "semana": 37,
+       "data": "2027-10-17",
+       "titulo": "Jesus Estava Lá no Começo",
+       "afirmacao": "Jesus estava com Deus antes de tudo existir",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo preexistente (Jo 1:1)",
+       "para_casa": "Ao acender a luz de manhã, diga: \"Antes de tudo existir, Jesus já estava com Deus\".",
+       "recursos": ""
+      },
+      {
+       "semana": 38,
+       "data": "2027-10-24",
+       "titulo": "Jesus Veio Me Visitar",
+       "afirmacao": "Jesus veio ao mundo por amor a mim",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Encarnação: Deus se faz carne",
+       "para_casa": "Quando alguém visitar vocês, diga: \"Jesus também veio nos visitar, porque nos ama\".",
+       "recursos": ""
+      },
+      {
+       "semana": 39,
+       "data": "2027-10-31",
+       "titulo": "Jesus Cuida de Mim Hoje",
+       "afirmacao": "Jesus cuida de mim agora, neste momento",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo intercede por nós (Hb 7:25)",
+       "para_casa": "Em qualquer momento do dia, pare e diga: \"Agora mesmo, Jesus está cuidando de você\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 10,
+     "titulo": "O Espírito Santo É Meu Amigo",
+     "ideia_sintese": "O Espírito Santo é a presença de Deus que fica comigo",
+     "versiculo": "Jo 14:17",
+     "ancora": null,
+     "inicio": "2027-11-07",
+     "fim": "2027-11-21",
+     "mensagem_abertura": "Começa \"O Espírito Santo É Meu Amigo\". Em três semanas, o bebê vai ouvir que Jesus mandou um amigo que fica com a gente: não dá para ver, como o vento, mas Ele está aqui e traz alegria. Versículo: Jo 14:17. Em casa, ao sentir uma brisa, diga: \"Não vemos o vento, mas ele está aqui. Assim é o Espírito Santo\".",
+     "ministracoes": [
+      {
+       "semana": 40,
+       "data": "2027-11-07",
+       "titulo": "Jesus Prometeu um Amigo",
+       "afirmacao": "Jesus mandou o Espírito Santo para ficar comigo",
+       "texto_base": "Jo 14:16-17",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo envia o Consolador (Jo 16:7)",
+       "para_casa": "Diga ao bebê: \"Jesus mandou um amigo para ficar com você: o Espírito Santo\".",
+       "recursos": "Bíblia, chocalhos, coração de pelúcia"
+      },
+      {
+       "semana": 41,
+       "data": "2027-11-14",
+       "titulo": "O Vento que Eu Não Vejo",
+       "afirmacao": "Eu não vejo o Espírito Santo, mas Ele está aqui",
+       "texto_base": "Jo 3:8; At 2:2",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "O Espírito que Jesus prometeu chegou como vento (At 2:2)",
+       "para_casa": "Sopre de leve no rosto do bebê ou faça um cata-vento girar: \"Não vemos o vento, mas ele está aqui\".",
+       "recursos": "Leque ou ventilador pequeno, lenços leves, bolhas de sabão"
+      },
+      {
+       "semana": 42,
+       "data": "2027-11-21",
+       "titulo": "O Espírito Santo Me Dá Alegria",
+       "afirmacao": "O Espírito Santo enche o meu coração de alegria",
+       "texto_base": "Gl 5:22; Rm 14:17",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Jesus se alegrou no Espírito Santo (Lc 10:21)",
+       "para_casa": "Cante uma música alegre e diga: \"O Espírito Santo enche o coração de alegria\".",
+       "recursos": "Chocalhos, fitas coloridas, música-tema"
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 11,
+     "titulo": "Minha Família É um Presente de Deus",
+     "ideia_sintese": "Deus me deu uma família que me ama, assim como Ele nos ama",
+     "versiculo": "Sl 127:3",
+     "ancora": null,
+     "inicio": "2027-11-28",
+     "fim": "2027-12-12",
+     "mensagem_abertura": "A série \"Minha Família É um Presente de Deus\" celebra quem cuida do bebê todo dia. Em três semanas, ele vai ouvir que a família é um presente e que também faz parte da família de Deus. Versículo: Sl 127:3. Em casa, agradeçam juntos a Deus por cada pessoa da família, dizendo o nome de cada uma.",
+     "ministracoes": [
+      {
+       "semana": 43,
+       "data": "2027-11-28",
+       "titulo": "Papai e Mamãe São Presentes",
+       "afirmacao": "Deus me deu papai e mamãe para me amar e cuidar",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo nos dá a família como bênção",
+       "para_casa": "Diga o nome de quem cuida do bebê em casa e agradeça a Deus por cada pessoa.",
+       "recursos": ""
+      },
+      {
+       "semana": 44,
+       "data": "2027-12-05",
+       "titulo": "Minha Família Me Abraça",
+       "afirmacao": "O abraço da minha família é um abraço de Deus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo nos abraça pelas pessoas que nos amam",
+       "para_casa": "Faça um abraço de família, todos juntos, e diga: \"Esse abraço é um presente de Deus\".",
+       "recursos": ""
+      },
+      {
+       "semana": 45,
+       "data": "2027-12-12",
+       "titulo": "Eu Faço Parte da Família de Deus",
+       "afirmacao": "Tenho dois lares: minha casa e a casa de Deus",
+       "texto_base": "",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Família de Deus (Ef 2:19)",
+       "para_casa": "No caminho para a igreja, diga: \"Vamos para a sua outra casa, a casa de Deus\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 12,
+     "titulo": "Aleluia! Deus É Grande!",
+     "ideia_sintese": "Deus é grande e faz maravilhas, e eu posso celebrar!",
+     "versiculo": "Sl 150:6",
+     "ancora": null,
+     "inicio": "2027-12-19",
+     "fim": "2028-01-02",
+     "mensagem_abertura": "Fechamos o ano com \"Aleluia! Deus É Grande!\". Em três semanas, o Berçário vai celebrar com palmas, música e movimento as maravilhas de Deus. Versículo: Sl 150:6. Em casa, coloquem uma música de louvor e celebrem juntos, com palmas e dança.",
+     "ministracoes": [
+      {
+       "semana": 46,
+       "data": "2027-12-19",
+       "titulo": "Deus Fez Coisas Grandes",
+       "afirmacao": "Deus é grande e faz maravilhas",
+       "texto_base": "Sl 126:3",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Jesus fez maravilhas por onde passou (Mc 7:37)",
+       "para_casa": "Mostre algo grande, como uma árvore ou o céu, e diga: \"Deus é grande e faz maravilhas\".",
+       "recursos": "Bíblia, imagens grandes da criação, chocalhos"
+      },
+      {
+       "semana": 47,
+       "data": "2027-12-26",
+       "titulo": "Eu Bato Palmas para Deus",
+       "afirmacao": "Eu louvo a Deus com todo o meu corpo",
+       "texto_base": "Sl 47:1",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Cristo é digno de todo louvor (Ap 5:12)",
+       "para_casa": "Coloque uma música de louvor e batam palmas juntos para Deus.",
+       "recursos": "Chocalhos, tambor macio, violão"
+      },
+      {
+       "semana": 48,
+       "data": "2028-01-02",
+       "titulo": "As Crianças Louvaram Jesus",
+       "afirmacao": "Tudo o que respira louva ao Senhor, e eu também",
+       "texto_base": "Mt 21:15-16; Sl 150:6",
+       "cre": true,
+       "faz": "Participa da rotina do culto: abraça a Bíblia, toca nela no versículo, louva com chocalho e recebe oração pelo nome.",
+       "ama": true,
+       "conexao_cristologica": "Jesus recebeu o louvor das crianças (Mt 21:16)",
+       "para_casa": "Cante e dance com o bebê: \"Tudo o que respira louva ao Senhor, e você também!\".",
+       "recursos": "Ramos de papel, chocalhos, música-tema"
+      }
+     ]
+    }
+   ],
+   "trilha": "faixas"
+  },
+  {
+   "id": "maternal",
+   "nome": "Maternal",
+   "idade": "2 e 3 anos",
+   "palavra": "Imitação",
+   "ciclo": "1 ano",
+   "cor": "#FDD900",
+   "selos": [
+    "k2",
+    "k3"
+   ],
+   "marco": "A criança sabe que Deus existe, que Jesus é real e que ela é de Deus, e começa a fazer sozinha aquilo que vê e aprende no culto.",
+   "alvos": {
+    "cre": "Sabe que a Bíblia é a Palavra de Deus, que Deus criou tudo e que Jesus é real e cuida dela.",
+    "faz": "Começa a obedecer, servir, compartilhar e participar do culto, imitando o que vê.",
+    "ama": "Sente o amor de Deus no ambiente acolhedor, carinho pela Palavra e empatia pelos amigos."
+   },
+   "series": [
+    {
+     "ano": 1,
+     "numero": 1,
+     "titulo": "Na Casa de Deus Eu Faço Igual",
+     "ideia_sintese": "Eu sou de Deus e gosto de estar na casa dEle.",
+     "versiculo": "Sl 122:1",
+     "ancora": null,
+     "inicio": "2027-02-07",
+     "fim": "2027-02-28",
+     "mensagem_abertura": "Começa a série \"Na Casa de Deus Eu Faço Igual\". Em quatro semanas, sua criança vai conhecer cada parte do culto: a chegada, o louvor, a Bíblia e a oração, e descobrir que Jesus também gostava de ir à casa de Deus. Frase da série: \"Eu sou de Deus e gosto de estar na casa dEle.\" Versículo: Sl 122:1. Em casa, fale do domingo com alegria e deixe que ela mostre o que faz no culto.",
+     "ministracoes": [
+      {
+       "semana": 1,
+       "data": "2027-02-07",
+       "titulo": "Bem-vindo à Casa de Deus",
+       "afirmacao": "Eu gosto de estar na casa de Deus.",
+       "texto_base": "Sl 122:1",
+       "cre": "Aprende que a igreja é a casa de Deus e a família de Deus.",
+       "faz": "Reconhece e participa dos momentos do culto: chegada, louvor, Bíblia, oração.",
+       "ama": "Sente segurança e alegria ao chegar.",
+       "conexao_cristologica": "Jesus está presente onde nos reunimos (Mt 18:20)",
+       "para_casa": "No caminho para a igreja, perguntem: \"O que a gente faz na casa de Deus?\". Deixe sua criança responder e mostrar como canta e ora.",
+       "recursos": ""
+      },
+      {
+       "semana": 2,
+       "data": "2027-02-14",
+       "titulo": "A Bíblia é o Livro de Deus",
+       "afirmacao": "A Bíblia é a Palavra de Deus para mim.",
+       "texto_base": "Sl 119:105",
+       "cre": "Sabe que a Bíblia é o livro que Deus nos deu.",
+       "faz": "Busca a Bíblia, segura com cuidado e \"lê\" junto com os tios.",
+       "ama": "Sente carinho e alegria ao ver a Bíblia.",
+       "conexao_cristologica": "Jesus é a Palavra de Deus (Jo 1:1)",
+       "para_casa": "Separe uma Bíblia infantil só dela e, antes de dormir, \"leiam\" juntos uma página. Diga: \"Esse é o livro de Deus\".",
+       "recursos": ""
+      },
+      {
+       "semana": 3,
+       "data": "2027-02-21",
+       "titulo": "Eu Canto para Deus",
+       "afirmacao": "Eu canto e louvo a Deus.",
+       "texto_base": "Sl 150:6",
+       "cre": "Sabe que Deus gosta de ouvir o nosso louvor.",
+       "faz": "Canta e faz os gestos das músicas sozinha.",
+       "ama": "Sente alegria ao louvar.",
+       "conexao_cristologica": "As crianças cantaram para Jesus (Mt 21:15-16)",
+       "para_casa": "Coloquem uma música do culto e deixe sua criança ensinar os gestos para a família.",
+       "recursos": ""
+      },
+      {
+       "semana": 4,
+       "data": "2027-02-28",
+       "titulo": "Jesus Ia à Casa de Deus",
+       "afirmacao": "Jesus gostava de ir à casa de Deus, e eu também.",
+       "texto_base": "Lc 4:16; Lc 2:41-42",
+       "cre": "Sabe que Jesus também ia à casa de Deus.",
+       "faz": "Imita Jesus: chega, ouve a Palavra e ora com os amigos.",
+       "ama": "Sente que faz parte, como Jesus fazia.",
+       "conexao_cristologica": "Jesus tinha o costume de ir à casa de Deus (Lc 4:16)",
+       "para_casa": "Conte que Jesus, quando era menino, gostava de ir à casa de Deus. Pergunte: \"E você, gosta?\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 2,
+     "titulo": "Deus Fez Tudo, e Tudo é Bom",
+     "ideia_sintese": "Deus fez tudo, e Deus fez tudo bom.",
+     "versiculo": "Gn 1:31 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-03-07",
+     "fim": "2027-03-28",
+     "mensagem_abertura": "Na série \"Deus Fez Tudo, e Tudo é Bom\", sua criança vai passear pela criação: a luz, o céu, o mar, o sol, os bichos e ela mesma, feita por Deus. Frase da série: \"Deus fez tudo, e Deus fez tudo bom.\" Versículo: Gn 1:31. Em casa, nos passeios, perguntem juntos \"Quem fez?\" e agradeçam pelo que encontrarem.",
+     "ministracoes": [
+      {
+       "semana": 5,
+       "data": "2027-03-07",
+       "titulo": "Luz, Céu e Mar",
+       "afirmacao": "Deus fez a luz, o céu e a terra.",
+       "texto_base": "Gn 1:1-13",
+       "cre": "Aprende que Deus é o Criador de todas as coisas.",
+       "faz": "Aponta e nomeia elementos da criação durante a ministração.",
+       "ama": "Sente encantamento pela obra de Deus.",
+       "conexao_cristologica": "Tudo foi feito por meio de Jesus (Jo 1:3)",
+       "para_casa": "Abram a janela e apontem juntos: a luz, o céu, as nuvens. Para cada coisa, perguntem: \"Quem fez?\".",
+       "recursos": ""
+      },
+      {
+       "semana": 6,
+       "data": "2027-03-14",
+       "titulo": "Sol, Lua, Estrelas e Bichos",
+       "afirmacao": "Deus fez o sol, a lua, as estrelas e todos os bichinhos.",
+       "texto_base": "Gn 1:14-25",
+       "cre": "Reconhece que cada coisa criada tem um propósito dado por Deus.",
+       "faz": "Imita sons e movimentos dos animais criados por Deus, cantando louvor.",
+       "ama": "Sente alegria diante da beleza da criação.",
+       "conexao_cristologica": "Jesus, criador de toda criatura (Cl 1:16)",
+       "para_casa": "À noite, olhem a lua e as estrelas. Depois brinquem de imitar os bichos que Deus fez.",
+       "recursos": ""
+      },
+      {
+       "semana": 7,
+       "data": "2027-03-21",
+       "titulo": "Deus Me Fez",
+       "afirmacao": "Deus me fez, e eu sou especial para Ele.",
+       "texto_base": "Gn 1:26-27",
+       "cre": "Sabe que foi criada por Deus e à imagem Dele.",
+       "faz": "Aprende a cuidar do próprio corpo como algo que Deus fez.",
+       "ama": "Sente-se amada e especial por ter sido criada por Deus.",
+       "conexao_cristologica": "Jesus é a imagem perfeita de Deus (Cl 1:15)",
+       "para_casa": "Na hora do banho, diga: \"Deus fez seus olhos, suas mãos, seus pés. Vamos cuidar do que Deus fez\".",
+       "recursos": ""
+      },
+      {
+       "semana": 8,
+       "data": "2027-03-28",
+       "titulo": "Tudo Isso é Muito Bom",
+       "afirmacao": "Tudo o que Deus fez é bom, e Jesus estava com Ele desde o começo.",
+       "texto_base": "Gn 1:31; Jo 1:3",
+       "cre": "Começa a associar Jesus à obra da criação (tudo foi feito por meio dEle).",
+       "faz": "Agradece a Deus por coisas específicas que vê ao seu redor.",
+       "ama": "Sente gratidão e admiração.",
+       "conexao_cristologica": "Jesus estava com Deus desde o começo (Jo 1:1-3)",
+       "para_casa": "Antes de dormir, agradeçam por três coisas que vocês viram hoje: \"Obrigado, Deus, porque tudo é bom\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 3,
+     "titulo": "Deus é Grande e Cuida de Mim",
+     "ideia_sintese": "Deus é grande e cuida de mim.",
+     "versiculo": "Sl 147:5 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-04-04",
+     "fim": "2027-04-25",
+     "mensagem_abertura": "A série \"Deus é Grande e Cuida de Mim\" traz histórias de um Deus que abre o mar, manda fogo do céu, multiplica o azeite e protege Noé. Frase da série: \"Deus é grande e cuida de mim.\" Versículo: Sl 147:5. Em casa, lembrem juntos de algo bom que Deus fez pela família e agradeçam.",
+     "ministracoes": [
+      {
+       "semana": 9,
+       "data": "2027-04-04",
+       "titulo": "Deus Abriu o Mar",
+       "afirmacao": "Deus é tão grande que pode fazer coisas impossíveis.",
+       "texto_base": "Êx 14",
+       "cre": "Reconhece o poder de Deus pela história do Mar Vermelho.",
+       "faz": "Participa de momentos de louvor celebrando o poder de Deus.",
+       "ama": "Sente admiração e confiança diante do poder de Deus.",
+       "conexao_cristologica": "Jesus manda no vento e no mar (Mc 4:39)",
+       "para_casa": "Contem a história do mar que se abriu usando uma bacia com água e as mãos. Terminem com palmas: \"Deus é grande!\".",
+       "recursos": ""
+      },
+      {
+       "semana": 10,
+       "data": "2027-04-11",
+       "titulo": "Elias e o Fogo de Deus",
+       "afirmacao": "Só Deus é o verdadeiro Deus.",
+       "texto_base": "1 Rs 18:20-39",
+       "cre": "Aprende que só existe um Deus verdadeiro.",
+       "faz": "Aprende a cantar louvores só para Deus.",
+       "ama": "Sente segurança em saber que Deus é o único e verdadeiro.",
+       "conexao_cristologica": "Jesus nos mostra o único Deus verdadeiro (Jo 17:3)",
+       "para_casa": "Cantem juntos uma música que diga que só Deus é Deus. Pergunte: \"Quem é o verdadeiro Deus?\".",
+       "recursos": ""
+      },
+      {
+       "semana": 11,
+       "data": "2027-04-18",
+       "titulo": "O Azeite Que Não Acabava",
+       "afirmacao": "Deus cuida de quem confia nEle.",
+       "texto_base": "2 Rs 4:1-7",
+       "cre": "Aprende que Deus cuida das necessidades das pessoas.",
+       "faz": "Aprende a pedir ajuda a Deus quando precisa de algo.",
+       "ama": "Sente confiança de que Deus cuida dela também.",
+       "conexao_cristologica": "Jesus multiplica o pouco (Jo 6:11)",
+       "para_casa": "Quando sua criança precisar de algo, ensine a pedir para Deus também: \"Deus, me ajuda\".",
+       "recursos": ""
+      },
+      {
+       "semana": 12,
+       "data": "2027-04-25",
+       "titulo": "A Arca de Noé",
+       "afirmacao": "Deus protege quem O ama e O obedece.",
+       "texto_base": "Gn 6-9 (simplificado)",
+       "cre": "Sabe que Deus protegeu Noé e sua família por causa da obediência.",
+       "faz": "Pratica um pequeno gesto de obediência simples.",
+       "ama": "Sente segurança no cuidado protetor de Deus.",
+       "conexao_cristologica": "Em Jesus estamos seguros (Jo 10:28)",
+       "para_casa": "Dê uma tarefa simples, como guardar os brinquedos, e elogie a obediência: \"Noé também obedeceu a Deus\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 4,
+     "titulo": "Deus Me Conhece pelo Nome",
+     "ideia_sintese": "Deus me conhece pelo nome e me ama.",
+     "versiculo": "Is 43:1 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-05-02",
+     "fim": "2027-05-23",
+     "mensagem_abertura": "Começa \"Deus Me Conhece pelo Nome\". Em quatro semanas, sua criança vai ouvir que Deus vê o seu coração, sabe onde ela está, está com ela mesmo escondido e a ama pelo nome. Frase da série: \"Deus me conhece pelo nome e me ama.\" Versículo: Is 43:1. Em casa, ore por ela dizendo o nome dela em voz alta.",
+     "ministracoes": [
+      {
+       "semana": 13,
+       "data": "2027-05-02",
+       "titulo": "Deus Vê o Meu Coração",
+       "afirmacao": "Deus vê o meu coração e quer me ajudar a escolher certo.",
+       "texto_base": "Gn 4:1-7 (ênfase pastoral)",
+       "cre": "Aprende que Deus se importa com o que sente e escolhe.",
+       "faz": "Pratica escolher um gesto bom (compartilhar, dizer \"por favor\").",
+       "ama": "Sente que pode confiar em Deus com seus sentimentos.",
+       "conexao_cristologica": "Jesus faz o coração novo (2 Co 5:17)",
+       "para_casa": "Durante o dia, elogie quando ela escolher bem: dividir, pedir por favor, esperar a vez.",
+       "recursos": ""
+      },
+      {
+       "semana": 14,
+       "data": "2027-05-09",
+       "titulo": "Deus Sabe Onde Eu Estou",
+       "afirmacao": "Onde eu estiver, Deus sabe e está comigo.",
+       "texto_base": "Jn 1-2 (simplificado)",
+       "cre": "Sabe que Deus está presente e sabe onde ela está.",
+       "faz": "Aprende a chamar por Deus quando sente medo.",
+       "ama": "Sente segurança ao saber que Deus a encontra sempre.",
+       "conexao_cristologica": "Jesus, o Bom Pastor, vai atrás de mim (Lc 15:4)",
+       "para_casa": "Brinquem de esconde-esconde e, ao encontrar sua criança, diga: \"Deus sempre sabe onde você está\".",
+       "recursos": ""
+      },
+      {
+       "semana": 15,
+       "data": "2027-05-16",
+       "titulo": "Deus Cuida de Mim Mesmo Escondido",
+       "afirmacao": "Deus está comigo mesmo quando eu não O vejo.",
+       "texto_base": "1 Rs 19:9-13",
+       "cre": "Aprende que Deus está presente mesmo quando parece estar sozinha.",
+       "faz": "Pratica ficar em silêncio por alguns segundos para \"ouvir\" Deus.",
+       "ama": "Sente paz ao saber que Deus nunca a deixa sozinha.",
+       "conexao_cristologica": "Jesus prometeu estar sempre comigo (Mt 28:20)",
+       "para_casa": "Antes de dormir, façam alguns segundos de silêncio, de olhos fechados, e depois uma oração curta.",
+       "recursos": ""
+      },
+      {
+       "semana": 16,
+       "data": "2027-05-23",
+       "titulo": "Jesus Olha Para Mim com Amor",
+       "afirmacao": "Jesus me conhece pelo nome e me ama.",
+       "texto_base": "Mc 10:13-16",
+       "cre": "Sabe que Jesus a conhece e a ama pessoalmente.",
+       "faz": "Aprende a se aproximar de Jesus com confiança, como as crianças no colo.",
+       "ama": "Sente-se amada e vista por Jesus.",
+       "conexao_cristologica": "Jesus abraça as crianças (Mc 10:16)",
+       "para_casa": "Pegue sua criança no colo e diga: \"Jesus chama você pelo nome e ama você\". Diga o nome dela.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 5,
+     "titulo": "Jesus Está Sempre Comigo",
+     "ideia_sintese": "Jesus está sempre comigo.",
+     "versiculo": "Mt 28:20 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-05-30",
+     "fim": "2027-06-20",
+     "mensagem_abertura": "Na série \"Jesus Está Sempre Comigo\", sua criança vai conhecer Daniel, os três amigos na fornalha e o povo no deserto, e descobrir que Deus está com a gente nos momentos difíceis. Frase da série: \"Jesus está sempre comigo.\" Versículo: Mt 28:20. Em casa, quando ela tiver medo, lembre: \"Jesus está com você\".",
+     "ministracoes": [
+      {
+       "semana": 17,
+       "data": "2027-05-30",
+       "titulo": "Daniel na Cova dos Leões",
+       "afirmacao": "Deus está comigo mesmo nos momentos difíceis.",
+       "texto_base": "Dn 6",
+       "cre": "Aprende que Deus protege quem confia nEle.",
+       "faz": "Aprende a orar quando sente medo.",
+       "ama": "Sente coragem ao lembrar que Deus está com ela.",
+       "conexao_cristologica": "Jesus é mais forte que todo perigo (Jo 16:33)",
+       "para_casa": "Quando ela sentir medo, ensine uma oração bem curta: \"Jesus, fica comigo\".",
+       "recursos": ""
+      },
+      {
+       "semana": 18,
+       "data": "2027-06-06",
+       "titulo": "Os Três Amigos na Fornalha",
+       "afirmacao": "Deus está comigo até no fogo, e eu não preciso ter medo.",
+       "texto_base": "Dn 3",
+       "cre": "Aprende que Deus caminha com quem O ama, mesmo nas provações.",
+       "faz": "Pratica ser corajosa para fazer o que é certo, mesmo com medo.",
+       "ama": "Sente confiança na presença de Deus.",
+       "conexao_cristologica": "Deus esteve com eles no fogo; Jesus é Deus conosco (Mt 1:23)",
+       "para_casa": "Conte a história dos três amigos e pergunte: \"Quem estava com eles no fogo?\". Jesus está com a gente também.",
+       "recursos": ""
+      },
+      {
+       "semana": 19,
+       "data": "2027-06-13",
+       "titulo": "Deus no Deserto",
+       "afirmacao": "Deus guia o meu caminho todos os dias.",
+       "texto_base": "Êx 13:21-22",
+       "cre": "Sabe que Deus guiou e cuidou do seu povo no deserto.",
+       "faz": "Aprende a seguir orientação com confiança (associando a Deus que guia).",
+       "ama": "Sente-se guiada e cuidada.",
+       "conexao_cristologica": "Jesus é a luz que guia (Jo 8:12)",
+       "para_casa": "Num passeio, deixe sua criança seguir você de mãos dadas e diga: \"Deus guia o nosso caminho\".",
+       "recursos": ""
+      },
+      {
+       "semana": 20,
+       "data": "2027-06-20",
+       "titulo": "Deus no Jardim, Deus Comigo",
+       "afirmacao": "Jesus é Deus comigo: Emanuel.",
+       "texto_base": "Gn 3:8-9; Mt 1:23",
+       "cre": "Começa a associar Jesus ao nome Emanuel, Deus conosco.",
+       "faz": "Aprende a \"conversar\" com Deus como quem caminha com um amigo.",
+       "ama": "Sente alegria de saber que Deus quer estar perto dela.",
+       "conexao_cristologica": "Emanuel, Deus conosco (Mt 1:23)",
+       "para_casa": "Façam uma caminhada curta conversando com Deus, como amigos que andam juntos.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 6,
+     "titulo": "Jesus Me Ama e Está Vivo!",
+     "ideia_sintese": "Jesus me ama tanto que deu a vida por mim, e Ele está vivo!",
+     "versiculo": "Jo 3:16 (sugestão)",
+     "ancora": "Páscoa",
+     "inicio": "2027-06-27",
+     "fim": "2027-07-18",
+     "mensagem_abertura": "A série \"Jesus Me Ama e Está Vivo!\" conta a história da Páscoa: Jesus é o Cordeiro de Deus, deu a vida por amor, ressuscitou e deixa o nosso coração limpinho. Frase da série: \"Jesus me ama tanto que deu a vida por mim, e Ele está vivo!\" Versículo: Jo 3:16. Em casa, repitam juntos \"Jesus está vivo!\" com alegria.",
+     "ministracoes": [
+      {
+       "semana": 21,
+       "data": "2027-06-27",
+       "titulo": "O Cordeiro que Deus Preparou",
+       "afirmacao": "Jesus é o Cordeiro que Deus preparou para nos salvar.",
+       "texto_base": "Jo 1:29",
+       "cre": "Aprende que Jesus é chamado de Cordeiro de Deus.",
+       "faz": "Participa de um momento de gratidão a Jesus.",
+       "ama": "Sente carinho ao pensar em Jesus como quem cuida dela.",
+       "conexao_cristologica": "Jesus, o Cordeiro de Deus (Jo 1:29)",
+       "para_casa": "Faça um momento de \"obrigado, Jesus\" antes de dormir: cada um agradece por uma coisa.",
+       "recursos": ""
+      },
+      {
+       "semana": 22,
+       "data": "2027-07-04",
+       "titulo": "Jesus Me Ama Tanto",
+       "afirmacao": "Jesus me ama tanto que deu a vida por mim.",
+       "texto_base": "Jo 3:16 (simplificado)",
+       "cre": "Sabe que Jesus morreu na cruz por amor.",
+       "faz": "Aprende a dizer \"Jesus me ama\" com as próprias palavras.",
+       "ama": "Sente-se profundamente amada.",
+       "conexao_cristologica": "A cruz, o maior amor (Jo 3:16)",
+       "para_casa": "Pergunte: \"Quanto Jesus ama você?\" e deixe sua criança responder do jeito dela, de braços abertos.",
+       "recursos": ""
+      },
+      {
+       "semana": 23,
+       "data": "2027-07-11",
+       "titulo": "Jesus Está Vivo!",
+       "afirmacao": "Jesus morreu, mas Ele está vivo!",
+       "texto_base": "Lc 24:1-6",
+       "cre": "Sabe que Jesus ressuscitou e está vivo.",
+       "faz": "Celebra com alegria e louvor a ressurreição de Jesus.",
+       "ama": "Sente alegria e esperança.",
+       "conexao_cristologica": "Ressurreição (Lc 24:6)",
+       "para_casa": "Brinquem de esconder um objeto numa \"caverna\" de almofadas e, ao abrir, digam: \"Vazio! Jesus está vivo!\".",
+       "recursos": ""
+      },
+      {
+       "semana": 24,
+       "data": "2027-07-18",
+       "titulo": "Coração Limpinho",
+       "afirmacao": "Jesus faz meu coração novo e limpinho.",
+       "texto_base": "Sl 51:10 (simplificado)",
+       "cre": "Aprende que Jesus pode limpar o coração das coisas erradas.",
+       "faz": "Pratica pedir perdão de forma simples.",
+       "ama": "Sente alívio e paz.",
+       "conexao_cristologica": "Jesus nos lava do pecado (1 Jo 1:9)",
+       "para_casa": "Quando ela fizer algo errado, ajude a pedir perdão de forma simples e diga: \"Jesus deixa o coração limpinho\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 7,
+     "titulo": "Jesus Cura",
+     "ideia_sintese": "Jesus cuida de quem está doente e triste.",
+     "versiculo": "Êx 15:26 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-07-25",
+     "fim": "2027-08-15",
+     "mensagem_abertura": "Começa a série \"Jesus Cura\". Em quatro semanas, sua criança vai conhecer a filha de Jairo, o homem que desceu pelo telhado, o cego de Jericó e os dez leprosos. Frase da série: \"Jesus cuida de quem está doente e triste.\" Versículo: Êx 15:26. Em casa, orem juntos por alguém que está doente ou triste.",
+     "ministracoes": [
+      {
+       "semana": 25,
+       "data": "2027-07-25",
+       "titulo": "Talita, a Filha de Jairo",
+       "afirmacao": "Jesus tem poder sobre tudo, até a morte.",
+       "texto_base": "Mt 9:18-26",
+       "cre": "Aprende que Jesus tem poder para curar e restaurar.",
+       "faz": "Aprende a pedir ajuda a Jesus quando alguém está doente.",
+       "ama": "Sente compaixão pelos que sofrem.",
+       "conexao_cristologica": "Jesus tem poder sobre a morte (Mc 5:41)",
+       "para_casa": "Lembrem de alguém doente e orem juntos, de mãos dadas.",
+       "recursos": ""
+      },
+      {
+       "semana": 26,
+       "data": "2027-08-01",
+       "titulo": "O Homem no Telhado",
+       "afirmacao": "Os amigos ajudaram, e Jesus curou.",
+       "texto_base": "Mc 2:1-12",
+       "cre": "Sabe que Jesus cura corpo e coração.",
+       "faz": "Aprende a ajudar os amigos, como os que carregaram o paralítico.",
+       "ama": "Sente alegria em ajudar o próximo.",
+       "conexao_cristologica": "Jesus perdoa e cura (Mc 2:5)",
+       "para_casa": "Proponha ajudar um irmão ou amigo em algo pequeno, como os amigos que carregaram o homem até Jesus.",
+       "recursos": ""
+      },
+      {
+       "semana": 27,
+       "data": "2027-08-08",
+       "titulo": "O Cego de Jericó",
+       "afirmacao": "Jesus escuta quando eu chamo por Ele.",
+       "texto_base": "Lc 18:35-43",
+       "cre": "Aprende que Jesus ouve o clamor de quem precisa dEle.",
+       "faz": "Pratica chamar por Jesus em oração simples.",
+       "ama": "Sente confiança de que Jesus escuta.",
+       "conexao_cristologica": "Jesus para e escuta (Lc 18:40)",
+       "para_casa": "Ensine sua criança a chamar Jesus em voz alta numa oração: \"Jesus, me escuta!\".",
+       "recursos": ""
+      },
+      {
+       "semana": 28,
+       "data": "2027-08-15",
+       "titulo": "Os Dez Leprosos",
+       "afirmacao": "Jesus cura, e eu posso agradecer.",
+       "texto_base": "Lc 17:11-19",
+       "cre": "Aprende que Jesus merece gratidão por tudo que faz.",
+       "faz": "Pratica dizer \"obrigada, Jesus\".",
+       "ama": "Sente gratidão genuína.",
+       "conexao_cristologica": "Jesus merece o nosso obrigado (Lc 17:16)",
+       "para_casa": "Pratiquem o \"obrigado, Jesus\" ao longo do dia: no lanche, no banho, no passeio.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 8,
+     "titulo": "Jesus Cuida",
+     "ideia_sintese": "Jesus cuida de mim.",
+     "versiculo": "1 Pe 5:7 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-08-22",
+     "fim": "2027-09-12",
+     "mensagem_abertura": "Na série \"Jesus Cuida\", sua criança vai ver Jesus encher a rede, multiplicar pães, acalmar a tempestade e lavar os pés dos amigos. Frase da série: \"Jesus cuida de mim.\" Versículo: 1 Pe 5:7. Em casa, mostre os cuidados do dia como presentes de Jesus.",
+     "ministracoes": [
+      {
+       "semana": 29,
+       "data": "2027-08-22",
+       "titulo": "A Grande Pesca",
+       "afirmacao": "Jesus sabe o que eu preciso.",
+       "texto_base": "Lc 5:1-10",
+       "cre": "Aprende que Jesus provê o que é necessário.",
+       "faz": "Aprende a confiar e obedecer, como Pedro obedeceu a Jesus.",
+       "ama": "Sente confiança na provisão de Jesus.",
+       "conexao_cristologica": "Jesus provê (Lc 5:6)",
+       "para_casa": "Peça uma coisa simples e, quando ela obedecer, conte que Pedro obedeceu a Jesus e a rede encheu.",
+       "recursos": ""
+      },
+      {
+       "semana": 30,
+       "data": "2027-08-29",
+       "titulo": "Cinco Pães e Dois Peixinhos",
+       "afirmacao": "Jesus pode fazer muito com pouquinho.",
+       "texto_base": "Jo 6:5-15",
+       "cre": "Aprende que Jesus multiplica o que é oferecido a Ele.",
+       "faz": "Pratica o gesto de compartilhar o que tem.",
+       "ama": "Sente alegria em compartilhar.",
+       "conexao_cristologica": "Jesus é o pão da vida (Jo 6:35)",
+       "para_casa": "No lanche, divida algo com sua criança e incentive que ela divida com alguém também.",
+       "recursos": ""
+      },
+      {
+       "semana": 31,
+       "data": "2027-09-05",
+       "titulo": "Jesus no Barco com a Tempestade",
+       "afirmacao": "Jesus tem poder sobre a tempestade e cuida de mim.",
+       "texto_base": "Mc 4:35-41",
+       "cre": "Aprende que Jesus tem poder até sobre o vento e o mar.",
+       "faz": "Aprende a não ter medo e chamar por Jesus nas tempestades da vida.",
+       "ama": "Sente paz mesmo diante do medo.",
+       "conexao_cristologica": "Jesus manda no vento e no mar (Mc 4:41)",
+       "para_casa": "Em dia de vento ou chuva forte, lembrem juntos: \"Jesus acalma a tempestade e cuida de nós\".",
+       "recursos": ""
+      },
+      {
+       "semana": 32,
+       "data": "2027-09-12",
+       "titulo": "Jesus Lava os Pés dos Amigos",
+       "afirmacao": "Jesus serve com amor, e eu também posso servir.",
+       "texto_base": "Jo 13:1-17",
+       "cre": "Aprende que Jesus serviu com humildade seus amigos.",
+       "faz": "Pratica um gesto simples de servir um amiguinho.",
+       "ama": "Sente alegria em servir como Jesus serviu.",
+       "conexao_cristologica": "Jesus veio para servir (Mc 10:45)",
+       "para_casa": "Deixe sua criança ajudar em uma tarefa da casa, como pôr a mesa, e diga: \"Você serviu como Jesus\".",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 9,
+     "titulo": "Jesus e Seus Amigos",
+     "ideia_sintese": "Jesus é meu melhor amigo.",
+     "versiculo": "Jo 15:14 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-09-19",
+     "fim": "2027-10-17",
+     "mensagem_abertura": "A série \"Jesus e Seus Amigos\" mostra, em cinco semanas, Jesus recebendo as crianças, Zaqueu, Marta e Maria, e os discípulos à mesa. Frase da série: \"Jesus é meu melhor amigo.\" Versículo: Jo 15:14. Em casa, ensine sua criança a contar para Jesus como foi o dia, como se conta para um amigo.",
+     "ministracoes": [
+      {
+       "semana": 33,
+       "data": "2027-09-19",
+       "titulo": "Jesus Recebe as Crianças",
+       "afirmacao": "Jesus adora estar com as crianças, inclusive comigo.",
+       "texto_base": "Mc 10:13-16",
+       "cre": "Sabe que Jesus recebeu as crianças com alegria.",
+       "faz": "Aprende a se aproximar de Jesus sem medo.",
+       "ama": "Sente-se amada e bem-vinda por Jesus.",
+       "conexao_cristologica": "Jesus recebe as crianças (Mc 10:14)",
+       "para_casa": "Diga para sua criança: \"Jesus adora estar com você\" e dê um abraço bem demorado.",
+       "recursos": ""
+      },
+      {
+       "semana": 34,
+       "data": "2027-09-26",
+       "titulo": "Zaqueu, o Baixinho",
+       "afirmacao": "Jesus quer ser meu amigo, do jeitinho que eu sou.",
+       "texto_base": "Lc 19:1-10",
+       "cre": "Aprende que Jesus busca quem está sozinho ou excluído.",
+       "faz": "Pratica incluir um amiguinho na brincadeira.",
+       "ama": "Sente-se aceita por Jesus.",
+       "conexao_cristologica": "Jesus veio buscar o perdido (Lc 19:10)",
+       "para_casa": "Incentive sua criança a chamar um amigo ou irmão para brincar junto, sem deixar ninguém de fora.",
+       "recursos": ""
+      },
+      {
+       "semana": 35,
+       "data": "2027-10-03",
+       "titulo": "Marta e Maria Recebem Jesus",
+       "afirmacao": "O melhor é ficar pertinho de Jesus.",
+       "texto_base": "Lc 10:38-42",
+       "cre": "Aprende que estar com Jesus é o mais importante.",
+       "faz": "Pratica ficar quietinha ouvindo a Palavra, como Maria.",
+       "ama": "Sente prazer em estar na presença de Jesus.",
+       "conexao_cristologica": "Jesus é a melhor parte (Lc 10:42)",
+       "para_casa": "Separe um momento quietinho para ouvir uma história da Bíblia, como Maria fez com Jesus.",
+       "recursos": ""
+      },
+      {
+       "semana": 36,
+       "data": "2027-10-10",
+       "titulo": "Jesus Come com os Amigos",
+       "afirmacao": "Jesus gosta de estar comigo em cada momento.",
+       "texto_base": "Jo 21:1-14",
+       "cre": "Aprende que Jesus buscava momentos simples com os amigos.",
+       "faz": "Participa de um momento de comunhão com os coleguinhas.",
+       "ama": "Sente alegria de estar na companhia de Jesus e dos amigos.",
+       "conexao_cristologica": "Jesus ressuscitado prepara a refeição (Jo 21:12)",
+       "para_casa": "Na refeição em família, conte que Jesus também gostava de comer com os amigos.",
+       "recursos": ""
+      },
+      {
+       "semana": 37,
+       "data": "2027-10-17",
+       "titulo": "Jesus é Meu Melhor Amigo",
+       "afirmacao": "Jesus é meu melhor amigo.",
+       "texto_base": "Jo 15:14-15",
+       "cre": "Sabe que Jesus a chama de amiga.",
+       "faz": "Aprende a falar com Jesus como se fala com um amigo.",
+       "ama": "Sente amizade genuína por Jesus.",
+       "conexao_cristologica": "Jesus nos chama de amigos (Jo 15:15)",
+       "para_casa": "Antes de dormir, convide sua criança a contar para Jesus como foi o dia, como se conta para um amigo.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 10,
+     "titulo": "Jesus Me Procura e Me Ensina a Amar",
+     "ideia_sintese": "Jesus me procura quando eu me perco, e me ensina a amar.",
+     "versiculo": "Lc 19:10 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-10-24",
+     "fim": "2027-11-14",
+     "mensagem_abertura": "Começa \"Jesus Me Procura e Me Ensina a Amar\". Em quatro semanas: a ovelha perdida, o bom samaritano, a sementinha que cresce e o mandamento de amar. Frase da série: \"Jesus me procura quando eu me perco, e me ensina a amar.\" Versículo: Lc 19:10. Em casa, procurem juntos alguém para ajudar nesta semana.",
+     "ministracoes": [
+      {
+       "semana": 38,
+       "data": "2027-10-24",
+       "titulo": "A Ovelhinha Perdida",
+       "afirmacao": "Jesus me procura quando eu me perco.",
+       "texto_base": "Lc 15:1-7",
+       "cre": "Aprende que Jesus busca quem se afasta dEle.",
+       "faz": "Pratica voltar e pedir ajuda quando erra.",
+       "ama": "Sente-se amada mesmo quando erra.",
+       "conexao_cristologica": "Jesus, o Bom Pastor (Jo 10:11)",
+       "para_casa": "Brinquem de procurar um bichinho de pelúcia escondido e digam: \"Jesus procura a gente quando se perde\".",
+       "recursos": ""
+      },
+      {
+       "semana": 39,
+       "data": "2027-10-31",
+       "titulo": "O Bom Samaritano",
+       "afirmacao": "Jesus quer que eu ajude quem precisa.",
+       "texto_base": "Lc 10:25-37 (simplificado)",
+       "cre": "Aprende que Jesus ensina a cuidar do próximo.",
+       "faz": "Pratica um gesto concreto de cuidado com um coleguinha.",
+       "ama": "Sente compaixão pelo próximo.",
+       "conexao_cristologica": "Jesus cuida de quem está ferido, como o samaritano",
+       "para_casa": "Combinem um gesto de cuidado nesta semana: levar um desenho para alguém, ajudar um coleguinha.",
+       "recursos": ""
+      },
+      {
+       "semana": 40,
+       "data": "2027-11-07",
+       "titulo": "A Sementinha que Cresce",
+       "afirmacao": "Deus faz crescer o amor por Jesus no meu coração.",
+       "texto_base": "Mc 4:26-29 (simplificado)",
+       "cre": "Aprende que o amor por Jesus cresce aos poucos no coração.",
+       "faz": "Pratica um pequeno gesto de cuidado, como regar uma planta.",
+       "ama": "Sente encantamento com o crescimento e o cuidado de Deus.",
+       "conexao_cristologica": "Ligados a Jesus, crescemos (Jo 15:5)",
+       "para_casa": "Plantem uma semente num copinho e reguem juntos nos próximos dias. Deus faz crescer.",
+       "recursos": ""
+      },
+      {
+       "semana": 41,
+       "data": "2027-11-14",
+       "titulo": "Eu Aprendo a Amar como Jesus",
+       "afirmacao": "Jesus me ensina a amar as pessoas.",
+       "texto_base": "Jo 13:34-35 (simplificado)",
+       "cre": "Aprende que Jesus deixou o exemplo e o mandamento de amar.",
+       "faz": "Pratica dizer e demonstrar \"eu te amo\" a um amiguinho.",
+       "ama": "Sente alegria em amar como Jesus ama.",
+       "conexao_cristologica": "Amar como Jesus amou (Jo 13:34)",
+       "para_casa": "Ensine sua criança a dizer \"eu te amo\" para alguém da família e mostrar com um abraço.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 11,
+     "titulo": "Eu Posso Falar com Jesus",
+     "ideia_sintese": "Eu posso falar com Jesus a qualquer momento.",
+     "versiculo": "Jr 33:3 (sugestão)",
+     "ancora": null,
+     "inicio": "2027-11-21",
+     "fim": "2027-12-12",
+     "mensagem_abertura": "Na série \"Eu Posso Falar com Jesus\", sua criança vai ver Jesus orando antes de escolher os amigos, ao repartir o pão, no jardim e pela família de Pedro. Frase da série: \"Eu posso falar com Jesus a qualquer momento.\" Versículo: Jr 33:3. Em casa, criem um momento fixo de oração, antes de comer ou de dormir.",
+     "ministracoes": [
+      {
+       "semana": 42,
+       "data": "2027-11-21",
+       "titulo": "Jesus Ora Antes de Escolher Seus Amigos",
+       "afirmacao": "Jesus sempre conversava com o Pai.",
+       "texto_base": "Lc 6:12-13",
+       "cre": "Aprende que Jesus orava com frequência.",
+       "faz": "Imita o gesto de orar (mãos postas, olhos fechados).",
+       "ama": "Sente que orar é algo bom e natural.",
+       "conexao_cristologica": "Jesus orava ao Pai (Lc 6:12)",
+       "para_casa": "Mostre como orar: mãos juntas e olhos fechados. Deixe que ela ore primeiro, do jeito dela.",
+       "recursos": ""
+      },
+      {
+       "semana": 43,
+       "data": "2027-11-28",
+       "titulo": "Jesus Agradece Antes de Repartir o Pão",
+       "afirmacao": "Eu também posso agradecer a Deus.",
+       "texto_base": "Jo 6:11",
+       "cre": "Aprende que Jesus agradecia a Deus antes de agir.",
+       "faz": "Pratica agradecer antes das refeições ou atividades.",
+       "ama": "Sente gratidão espontânea.",
+       "conexao_cristologica": "Jesus deu graças (Jo 6:11)",
+       "para_casa": "Antes de cada refeição da semana, deixe sua criança fazer a oração de agradecimento.",
+       "recursos": ""
+      },
+      {
+       "semana": 44,
+       "data": "2027-12-05",
+       "titulo": "Jesus Ora no Jardim",
+       "afirmacao": "Jesus fala com o Pai em todos os momentos, até os difíceis.",
+       "texto_base": "Mt 26:36-39 (simplificado)",
+       "cre": "Aprende que Jesus buscava o Pai também nos momentos difíceis.",
+       "faz": "Pratica orar em um momento de dificuldade simples da rotina.",
+       "ama": "Sente segurança em saber que pode falar com Deus sempre.",
+       "conexao_cristologica": "Jesus orou no Getsêmani (Mt 26:39)",
+       "para_casa": "Quando algo difícil acontecer, como um machucado ou uma briga, parem e orem juntos.",
+       "recursos": ""
+      },
+      {
+       "semana": 45,
+       "data": "2027-12-12",
+       "titulo": "Eu Oro Pela Minha Família",
+       "afirmacao": "Posso orar pela minha família e pelos meus amigos.",
+       "texto_base": "Mc 1:29-31",
+       "cre": "Aprende que Jesus se importa com a família das pessoas.",
+       "faz": "Pratica orar nomeando pessoas da própria família.",
+       "ama": "Sente carinho e cuidado ao orar por quem ama.",
+       "conexao_cristologica": "Jesus cuidou da família de Pedro (Mc 1:31)",
+       "para_casa": "Façam uma oração dizendo o nome de cada pessoa da família, um de cada vez.",
+       "recursos": ""
+      }
+     ]
+    },
+    {
+     "ano": 1,
+     "numero": 12,
+     "titulo": "Jesus Nasceu",
+     "ideia_sintese": "Jesus veio ao mundo como uma criança, para ser meu Salvador e amigo.",
+     "versiculo": "Lc 2:11 (sugestão)",
+     "ancora": "Natal",
+     "inicio": "2027-12-19",
+     "fim": "2028-01-09",
+     "mensagem_abertura": "Chegou a série de Natal, \"Jesus Nasceu\": o nascimento, Jesus apresentado no templo, Jesus menino e o maior presente de todos. Frase da série: \"Jesus veio ao mundo como uma criança, para ser meu Salvador e amigo.\" Versículo: Lc 2:11. Em casa, montem o presépio juntos e deixem sua criança contar a história.",
+     "ministracoes": [
+      {
+       "semana": 46,
+       "data": "2027-12-19",
+       "titulo": "O Nascimento de Jesus",
+       "afirmacao": "Jesus nasceu para ser meu Salvador.",
+       "texto_base": "Lc 2:1-7",
+       "cre": "Sabe que Jesus nasceu como um bebê, verdadeiramente Deus e homem.",
+       "faz": "Participa de momentos de celebração do nascimento de Jesus.",
+       "ama": "Sente encanto e alegria pelo nascimento de Jesus.",
+       "conexao_cristologica": "Nasceu o Salvador (Lc 2:11)",
+       "para_casa": "Contem a história do nascimento de Jesus com o presépio ou bonequinhos.",
+       "recursos": ""
+      },
+      {
+       "semana": 47,
+       "data": "2027-12-26",
+       "titulo": "Jesus é Apresentado no Templo",
+       "afirmacao": "Desde bebê, Jesus já era especial para Deus e para as pessoas.",
+       "texto_base": "Lc 2:22-38",
+       "cre": "Aprende que Jesus foi reconhecido como o Salvador desde pequeno.",
+       "faz": "Aprende a \"apresentar\" e dedicar coisas importantes a Deus.",
+       "ama": "Sente que Jesus faz parte da sua história desde o início.",
+       "conexao_cristologica": "Simeão viu o Salvador (Lc 2:30)",
+       "para_casa": "Ore por sua criança colocando a mão sobre ela e agradecendo a Deus pela vida dela.",
+       "recursos": ""
+      },
+      {
+       "semana": 48,
+       "data": "2028-01-02",
+       "titulo": "Jesus Menino no Templo",
+       "afirmacao": "Jesus cresceu como eu, e amava as coisas de Deus.",
+       "texto_base": "Lc 2:41-52",
+       "cre": "Aprende que Jesus também foi criança e crescia como ela.",
+       "faz": "Pratica gostar de ir à Casa de Deus, como Jesus gostava.",
+       "ama": "Sente identificação e proximidade com Jesus.",
+       "conexao_cristologica": "Jesus cresceu como eu (Lc 2:52)",
+       "para_casa": "Mostre fotos de quando sua criança era menor e conte que Jesus também cresceu e amava a casa de Deus.",
+       "recursos": ""
+      },
+      {
+       "semana": 49,
+       "data": "2028-01-09",
+       "titulo": "Jesus, o Meu Natal",
+       "afirmacao": "Jesus é o presente mais lindo que eu já recebi.",
+       "texto_base": "Is 9:6 (simplificado)",
+       "cre": "Sabe que Jesus é o motivo verdadeiro do Natal.",
+       "faz": "Participa da celebração de Natal com gratidão.",
+       "ama": "Sente alegria profunda pelo presente que é Jesus.",
+       "conexao_cristologica": "Um menino nos nasceu (Is 9:6)",
+       "para_casa": "Antes de abrir um presente, digam juntos: \"Jesus é o presente mais lindo\".",
+       "recursos": ""
+      }
+     ]
+    }
+   ],
+   "trilha": "faixas"
+  },
   {
    "id": "pre-primario",
    "nome": "Pré-primário",
@@ -1039,7 +2649,8 @@
       }
      ]
     }
-   ]
+   ],
+   "trilha": "grande-historia"
   },
   {
    "id": "primario",
@@ -2033,7 +3644,8 @@
       }
      ]
     }
-   ]
+   ],
+   "trilha": "grande-historia"
   },
   {
    "id": "connect",
@@ -3027,7 +4639,8 @@
       }
      ]
     }
-   ]
+   ],
+   "trilha": "grande-historia"
   }
  ]
 }

@@ -338,3 +338,6 @@ h1,h2,h3{margin:0}
 .caixa.catecismo{background:#F6F4FB;border-left:6px solid var(--roxo)}
 .caixa.catecismo b{flex:1 1 100%;margin:2px 0 4px;color:var(--roxo);font-size:17px}
 @media (max-width:700px){.torre{min-height:0;margin-top:8px}.bloco{padding:11px 14px}}
+
+.trilha-tag{align-self:flex-start;font-family:Folks,Poppins,sans-serif;font-weight:700;font-size:12px;color:#fff;background:var(--roxo);padding:3px 10px;border-radius:999px;margin-bottom:4px}
+.trilha-tag.por-faixa{background:var(--lavanda)}

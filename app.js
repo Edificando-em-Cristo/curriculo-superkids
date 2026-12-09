@@ -110,7 +110,8 @@
 
     var atos = dados.atos.map(function (a) {
       var ms = [];
-      dados.faixas[0].series.forEach(function (s) { if (s.ato === a.numero) ms = ms.concat(s.ministracoes); });
+      var gh = dados.faixas.filter(function (f) { return f.trilha === 'grande-historia'; })[0];
+      gh.series.forEach(function (s) { if (s.ato === a.numero) ms = ms.concat(s.ministracoes); });
       var ini = ms.length ? data(ms[0].data) : null, fim = ms.length ? data(ms[ms.length - 1].data) : null;
       var quando = ini ? ini.getDate() + ' ' + MES_CURTO[ini.getMonth()] + ' a ' + fim.getDate() + ' ' + MES_CURTO[fim.getMonth()] : '';
       return '<li class="ato" style="--c:' + COR_ATO[a.numero - 1] + '">' +
@@ -124,6 +125,7 @@
       return '<a class="cartao-faixa' + (v.escuro ? ' escuro' : '') + '" href="' + linkFaixa(f) + '" style="' + estiloFaixa(f.id) + '">' +
         '<span class="cartao-faixa-topo">' + (v.escuro ? img('logo-connect-branco.svg', f.nome, true) : selos(f.id, f.nome)) + '</span>' +
         '<span class="cartao-faixa-corpo">' +
+        '<span class="trilha-tag' + (f.trilha === 'faixas' ? ' por-faixa' : '') + '">' + (f.trilha === 'faixas' ? 'currículo por faixas' : 'a grande história') + '</span>' +
         '<span class="meta">' + esc(f.idade) + ' · ' + domingos(f) + ' domingos</span>' +
         '<h3>' + esc(f.nome) + '</h3>' +
         '<span class="palavra">' + esc(String(f.palavra).toLowerCase()) + '</span>' +
@@ -157,12 +159,12 @@
 
       '<section id="faixas" class="secao"><div class="largura">' +
       '<h2 class="secao-titulo">Escolha a faixa da sua criança</h2>' +
-      '<p class="secao-sub">Pré-primário, Primário e Connect seguem A Grande História. Berçário e Maternal continuam no currículo por faixas, pensado para os pequenos.</p>' +
-      '<div class="cartoes-faixa cartoes-3">' + cartoes + '</div></div></section>' +
+      '<p class="secao-sub">Berçário e Maternal seguem o currículo por faixas, pensado para os pequenos. Pré-primário, Primário e Connect acompanham A Grande História, junto com a igreja.</p>' +
+      '<div class="cartoes-faixa">' + cartoes + '</div></div></section>' +
 
       '<section class="secao ancoras"><div class="largura ancoras-grade"><div>' +
       '<h2 class="secao-titulo">Páscoa e Natal dentro da história</h2>' +
-      '<p class="secao-sub">As datas especiais caem dentro da série da semana, e o Kids faz a ponte para Jesus.</p></div>' +
+      '<p class="secao-sub">Na Grande História, as datas especiais caem dentro da série da semana, e o Kids faz a ponte para Jesus. Berçário e Maternal têm séries próprias de Páscoa e Natal.</p></div>' +
       '<div class="ancoras-cartoes"><div class="ancora"><strong>Páscoa</strong><p>28 de março. A promessa a Abraão e o cordeiro que Deus provê levam ao túmulo vazio.</p></div>' +
       '<div class="ancora"><strong>Natal</strong><p>19 de dezembro. A história termina onde começou: Deus conosco, para sempre.</p></div></div></div></section>';
   }
@@ -171,7 +173,7 @@
     var agora = agoraChave === chaveSerie(s);
     var festa = !!s.ancora;
     return '<a class="serie' + (festa ? ' festa' : '') + (agora ? ' agora' : '') + '" href="' + linkSerie(f, s) + '">' +
-      '<span class="serie-cab"><span class="meta">Ato ' + esc(s.ato) + ' · ' + esc(meses(s)) + '</span><span class="numero">' + esc(s.numero) + '</span></span>' +
+      '<span class="serie-cab"><span class="meta">' + (s.ato ? 'Ato ' + esc(s.ato) + ' · ' : '') + esc(meses(s)) + '</span><span class="numero">' + esc(s.numero) + '</span></span>' +
       '<h3>' + esc(s.titulo) + '</h3><p>' + esc(s.ideia_sintese) + '</p>' +
       '<span class="serie-pe"><span class="meta">' + s.ministracoes.length + ' domingos' + (s.versiculo ? ' · ' + esc(String(s.versiculo).replace(/\s*\(sugestão\)/, '')) : '') + '</span>' +
       (festa ? '<span class="selo-texto festa">' + esc(s.ancora) + '</span>' : '') +
@@ -263,7 +265,7 @@
       '<div class="largura"><a class="voltar" href="' + linkFaixa(f) + '">← ' + esc(f.nome) + '</a>' +
       '<div class="serie-hero-grade" style="margin-top:16px"><div class="serie-hero-texto">' +
       '<div class="serie-info"><span class="pilula-serie"><b>' + esc(s.numero) + '</b>série ' + esc(s.numero) + (anos(f).length > 1 ? ' · ano ' + esc(s.ano) : '') + '</span>' +
-      '<span>' + esc(f.nome) + ' · Ato ' + esc(s.ato) + ' · ' + esc(periodo(s)) + ' · ' + s.ministracoes.length + ' domingos</span>' +
+      '<span>' + esc(f.nome) + (s.ato ? ' · Ato ' + esc(s.ato) : '') + ' · ' + esc(periodo(s)) + ' · ' + s.ministracoes.length + ' domingos</span>' +
       (s.ancora ? '<span class="selo-texto festa">' + esc(s.ancora) + '</span>' : '') + '</div>' +
       '<h1>' + esc(s.titulo) + '</h1>' +
       '<p class="frase">' + esc(s.ideia_sintese) + '</p>' +
