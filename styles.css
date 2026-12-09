@@ -321,3 +321,20 @@ h1,h2,h3{margin:0}
   .fund-texto{font-size:16px}
   .peca-grande{flex:1 1 100%;max-width:360px;margin:0 auto}
 }
+
+/* A Grande História: torre de blocos, atos e catecismo */
+.torre{flex:1 1 420px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;min-height:clamp(270px,34vw,440px);margin-bottom:calc(-1*var(--onda-h));padding-bottom:var(--onda-h)}
+.bloco{position:relative;width:var(--w);display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:12px;background:var(--c);color:#fff;text-decoration:none;box-shadow:inset 0 -6px 0 rgba(0,0,0,.14)}
+.bloco::before{content:"";position:absolute;left:14px;right:14px;top:-9px;height:10px;background:radial-gradient(circle at 50% 100%,var(--c) 8px,transparent 8.5px) 0 0/34px 10px repeat-x;filter:brightness(1.05)}
+.bloco-num{font-family:Folks,Poppins,sans-serif;font-weight:900;font-size:20px;width:34px;height:34px;border-radius:999px;display:grid;place-items:center;background:rgba(255,255,255,.25)}
+.bloco-nome{font-family:Folks,Poppins,sans-serif;font-weight:900;font-size:clamp(17px,1.8vw,22px);-webkit-text-stroke:3px rgba(0,0,0,.18);paint-order:stroke fill}
+.bloco:hover{transform:translateY(-2px)}
+.atos{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.ato{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:22px;padding:20px;border-top:8px solid var(--c);box-shadow:5px 6px 0 0 var(--lavanda-clara)}
+.ato-num{flex:0 0 auto;font-family:Folks,Poppins,sans-serif;font-weight:900;font-size:22px;color:#fff;background:var(--c);width:44px;height:44px;border-radius:12px;display:grid;place-items:center}
+.ato h3{margin:4px 0 6px;font-size:22px;color:var(--tinta)}
+.ato-frase{margin:0;font-family:Folks,Poppins,sans-serif;font-weight:700;font-size:18px;line-height:1.35;color:var(--roxo)}
+.cartoes-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.caixa.catecismo{background:#F6F4FB;border-left:6px solid var(--roxo)}
+.caixa.catecismo b{flex:1 1 100%;margin:2px 0 4px;color:var(--roxo);font-size:17px}
+@media (max-width:700px){.torre{min-height:0;margin-top:8px}.bloco{padding:11px 14px}}

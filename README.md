@@ -1,3 +1,20 @@
+# A Grande História da Bíblia · SuperKids 2027 (branch `grande-historia`)
+
+Simulação do currículo do SuperKids acompanhando a Jornada 2027 da Edificando: a Bíblia como uma só história, em 6 atos, 12 séries e 47 domingos (31/01 a 19/12/2027). Pré-primário, Primário e Connect seguem esta trilha; Berçário e Maternal continuam no currículo por faixas (branch `main`).
+
+O conteúdo fica em **`grande-historia.json`**, no mesmo formato do `curriculo.json`, com estes campos a mais:
+
+| Campo | O que é |
+|---|---|
+| `atos[]` | Os seis atos, com a frase-âncora de cada um |
+| `series[].ato`, `series[].titulo_igreja` | O ato da série e o título usado no culto dos adultos |
+| `ministracoes[].pergunta`, `.resposta` | A pergunta do catecismo (igual para a igreja toda) e a resposta da faixa |
+| `ministracoes[].titulo_igreja`, `.data_especial` | O título da mensagem dos adultos e datas como Páscoa ou Dia das Mães |
+
+A planilha de origem é "A Grande História da Bíblia · SuperKids 2027 · Planilha (simulação)", no Drive. Tudo aqui ainda passa por revisão.
+
+---
+
 # Currículo SuperKids 2027–2028
 
 Site do currículo do ministério infantil SuperKids (Igreja Edificando em Cristo). Mostra, para famílias e para quem ministra, o que cada criança vive em cada domingo, do Berçário à Connect.

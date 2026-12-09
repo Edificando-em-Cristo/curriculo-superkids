@@ -1,6 +1,6 @@
-/* Currículo SuperKids 2027–2028
-   Todo o conteúdo vem de curriculo.json. Para mudar textos, datas ou séries,
-   edite só o curriculo.json; este arquivo cuida apenas de mostrar. */
+/* A Grande História da Bíblia · SuperKids 2027 (branch grande-historia)
+   Todo o conteúdo vem de grande-historia.json. Para mudar textos, datas ou séries,
+   edite só o grande-historia.json; este arquivo cuida apenas de mostrar. */
 (function () {
   'use strict';
 
@@ -101,14 +101,22 @@
   function fecharMenu() { menu.classList.remove('aberto'); menuBotao.setAttribute('aria-expanded', 'false'); }
 
   // ---------- telas ----------
+  var COR_ATO = ['#55C5D0', '#F05B72', '#E0B800', '#583696', '#7FA81F', '#F58345'];
   function telaInicio() {
-    var degraus = dados.faixas.map(function (f, i) {
-      var v = visual(f.id);
-      var alturas = ['clamp(70px,8.5vw,120px)', 'clamp(110px,13vw,190px)', 'clamp(150px,18vw,260px)', 'clamp(190px,23vw,330px)', 'clamp(230px,28vw,400px)'];
-      return '<a class="degrau" href="' + linkFaixa(f) + '" aria-label="' + esc(f.nome + ', ' + f.idade) + '">' +
-        '<span class="degrau-selos">' + selos(f.id, '') + '</span>' +
-        '<span class="degrau-barra" style="background:' + v.barra + ';height:calc(' + (alturas[i] || alturas[4]) + ' + var(--onda-h))"><span' +
-        (v.escuro ? ' style="color:#F58345;-webkit-text-stroke:0"' : '') + '>' + esc(v.verbo) + '</span></span></a>';
+    var torre = dados.atos.slice().reverse().map(function (a) {
+      return '<a class="bloco" href="#atos" data-rolar="atos" style="--c:' + COR_ATO[a.numero - 1] + ';--w:' + (100 - (a.numero - 1) * 7) + '%">' +
+        '<span class="bloco-num">' + a.numero + '</span><span class="bloco-nome">' + esc(a.nome) + '</span></a>';
+    }).join('');
+
+    var atos = dados.atos.map(function (a) {
+      var ms = [];
+      dados.faixas[0].series.forEach(function (s) { if (s.ato === a.numero) ms = ms.concat(s.ministracoes); });
+      var ini = ms.length ? data(ms[0].data) : null, fim = ms.length ? data(ms[ms.length - 1].data) : null;
+      var quando = ini ? ini.getDate() + ' ' + MES_CURTO[ini.getMonth()] + ' a ' + fim.getDate() + ' ' + MES_CURTO[fim.getMonth()] : '';
+      return '<li class="ato" style="--c:' + COR_ATO[a.numero - 1] + '">' +
+        '<span class="ato-num">' + a.numero + '</span>' +
+        '<div><span class="meta">' + esc(a.textos) + ' · ' + esc(quando) + ' · ' + ms.length + ' domingos</span>' +
+        '<h3>' + esc(a.nome) + '</h3><p class="ato-frase">“' + esc(a.frase) + '”</p></div></li>';
     }).join('');
 
     var cartoes = dados.faixas.map(function (f) {
@@ -116,58 +124,54 @@
       return '<a class="cartao-faixa' + (v.escuro ? ' escuro' : '') + '" href="' + linkFaixa(f) + '" style="' + estiloFaixa(f.id) + '">' +
         '<span class="cartao-faixa-topo">' + (v.escuro ? img('logo-connect-branco.svg', f.nome, true) : selos(f.id, f.nome)) + '</span>' +
         '<span class="cartao-faixa-corpo">' +
-        '<span class="meta">' + esc(f.idade) + ' · ciclo de ' + esc(f.ciclo) + '</span>' +
+        '<span class="meta">' + esc(f.idade) + ' · ' + domingos(f) + ' domingos</span>' +
         '<h3>' + esc(f.nome) + '</h3>' +
         '<span class="palavra">' + esc(String(f.palavra).toLowerCase()) + '</span>' +
         '<p>' + esc(f.marco) + '</p>' +
-        '<span class="ver">Ver o programa →</span></span></a>';
+        '<span class="ver">Ver o plano →</span></span></a>';
     }).join('');
 
     return '' +
       '<section class="hero"><span class="mancha" aria-hidden="true"></span>' +
       '<div class="largura hero-grade"><div class="hero-texto">' +
-      '<span class="etiqueta">do berço aos 12 anos</span>' +
-      '<h1>Uma jornada para crer, viver e amar Jesus.</h1>' +
-      '<p>O currículo do SuperKids mostra o que cada criança vive em cada domingo, do Berçário à Connect. Cinco faixas, uma só direção: tudo aponta para Jesus.</p>' +
+      '<span class="etiqueta">2027 · a igreja inteira na mesma história</span>' +
+      '<h1>A Grande História da Bíblia</h1>' +
+      '<p>Em 2027 a Edificando percorre a Bíblia como uma só história, de Gênesis ao Apocalipse, em 47 domingos. No SuperKids, as crianças ouvem a mesma história que os pais, no mesmo domingo, do jeito de cada idade.</p>' +
       '<div class="botoes"><a class="botao botao-principal" href="#faixas" data-rolar="faixas">Escolher uma faixa</a>' +
-      '<a class="botao botao-secundario" href="#base" data-rolar="base">Como funciona</a></div></div>' +
-      '<div class="degraus">' + degraus + '</div></div>' + ONDA + '</section>' +
+      '<a class="botao botao-secundario" href="#atos" data-rolar="atos">Os seis atos</a></div></div>' +
+      '<div class="torre" aria-label="Os seis atos da história, empilhados como blocos">' + torre + '</div></div>' + ONDA + '</section>' +
 
-      '<section id="base" class="secao base"><div class="largura">' +
-      '<h2 class="secao-titulo">Cada domingo trabalha três coisas</h2>' +
-      '<p class="secao-sub">Não basta saber. A criança precisa viver e amar aquilo que aprende. Por isso toda ministração tem um alvo para a cabeça, as mãos e o coração.</p>' +
+      '<section id="atos" class="secao base"><div class="largura">' +
+      '<h2 class="secao-titulo">' + esc(dados.pergunta_ancora) + '</h2>' +
+      '<p class="secao-sub">A cada ato, a resposta ganha uma frase. Em dezembro, as crianças e a igreja inteira contam a Bíblia de cor, em seis frases.</p>' +
+      '<ol class="atos">' + atos + '</ol></div></section>' +
+
+      '<section class="secao"><div class="largura">' +
+      '<h2 class="secao-titulo">O que cada domingo traz</h2>' +
       '<div class="eixos">' +
-      '<div class="eixo"><span class="eixo-nome">crê</span><h3>O que ela sabe de Deus</h3><p>Ortodoxia: a verdade da Bíblia, contada do jeito que cada idade entende.</p></div>' +
-      '<div class="eixo"><span class="eixo-nome">faz</span><h3>O que ela vive no culto</h3><p>Ortopraxia: um gesto, uma oração, uma atitude que ela pratica ali mesmo.</p></div>' +
-      '<div class="eixo"><span class="eixo-nome">ama</span><h3>O que ela sente por Jesus</h3><p>Ortopatia: o afeto e a confiança que nascem quando ela conhece quem Ele é.</p></div>' +
-      '</div><div class="faixa-jesus"><strong>tudo aponta para Jesus</strong><span>Cada ministração tem uma conexão com Cristo, e a mesma verdade volta mais funda a cada faixa, como uma espiral que cresce.</span></div>' +
-      '<p class="mais-fundo"><a class="botao botao-secundario" href="#/fundamentos">Entenda por que fazemos assim →</a></p>' +
+      '<div class="eixo"><span class="eixo-nome">a história</span><h3>A mesma da igreja</h3><p>O texto-base é o mesmo do culto dos adultos. A família pode conversar sobre a mesma história no almoço.</p></div>' +
+      '<div class="eixo"><span class="eixo-nome">a pergunta</span><h3>O catecismo</h3><p>Uma pergunta por domingo, igual para a igreja toda, com uma resposta do tamanho de cada faixa.</p></div>' +
+      '<div class="eixo"><span class="eixo-nome">crê, faz, ama</span><h3>Os três alvos</h3><p>O que a criança crê, o que pratica e o que ama. Os alvos de cada faixa não mudam.</p></div>' +
+      '</div><div class="faixa-jesus"><strong>tudo aponta para Jesus</strong><span>Até no Antigo Testamento, cada domingo mostra como a promessa de Deus se cumpre em Jesus: Deus prometeu… e Jesus cumpriu!</span></div>' +
       '</div></section>' +
 
       '<section id="faixas" class="secao"><div class="largura">' +
       '<h2 class="secao-titulo">Escolha a faixa da sua criança</h2>' +
-      '<p class="secao-sub">Cada faixa tem uma palavra, um alvo para o fim do ciclo e um plano de séries para o ano.</p>' +
-      '<div class="cartoes-faixa">' + cartoes + '</div></div></section>' +
+      '<p class="secao-sub">Pré-primário, Primário e Connect seguem A Grande História. Berçário e Maternal continuam no currículo por faixas, pensado para os pequenos.</p>' +
+      '<div class="cartoes-faixa cartoes-3">' + cartoes + '</div></div></section>' +
 
       '<section class="secao ancoras"><div class="largura ancoras-grade"><div>' +
-      '<h2 class="secao-titulo">Duas datas em que todo mundo se encontra</h2>' +
-      '<p class="secao-sub">Cada faixa segue o seu caminho, mas na Páscoa e no Natal todas falam da mesma história, cada uma do seu jeito. É a conversa que a família inteira pode ter em casa.</p></div>' +
-      '<div class="ancoras-cartoes"><div class="ancora"><strong>Páscoa</strong><p>Jesus morreu e ressuscitou. Do "Jesus está vivo!" do Berçário ao "a Páscoa é a minha história" da Connect.</p></div>' +
-      '<div class="ancora"><strong>Natal</strong><p>Jesus nasceu. Do "maior presente de Deus" ao "Emanuel, Deus conosco".</p></div></div></div></section>' +
-
-      '<section class="secao"><div class="largura publicos">' +
-      '<div class="publico" style="background:#FFF6BF"><h2>Para famílias</h2><p>Escolha a faixa da sua criança e veja o que ela vai viver em cada domingo. Toda série começa com uma mensagem para a família, e cada domingo traz um "Para casa".</p>' +
-      '<a class="botao botao-principal" href="#faixas" data-rolar="faixas">Ver as faixas</a></div>' +
-      '<div class="publico" style="background:#D6D7EC"><h2>Para quem ministra</h2><p>Cada domingo traz o texto-base, a afirmação, os três alvos e a conexão com Jesus. Prepare-se com antecedência pela série da sua faixa.</p>' +
-      '<a class="botao botao-secundario" href="#faixas" data-rolar="faixas">Preparar minha ministração</a></div>' +
-      '</div></section>';
+      '<h2 class="secao-titulo">Páscoa e Natal dentro da história</h2>' +
+      '<p class="secao-sub">As datas especiais caem dentro da série da semana, e o Kids faz a ponte para Jesus.</p></div>' +
+      '<div class="ancoras-cartoes"><div class="ancora"><strong>Páscoa</strong><p>28 de março. A promessa a Abraão e o cordeiro que Deus provê levam ao túmulo vazio.</p></div>' +
+      '<div class="ancora"><strong>Natal</strong><p>19 de dezembro. A história termina onde começou: Deus conosco, para sempre.</p></div></div></div></section>';
   }
 
   function cartaoSerie(f, s, agoraChave) {
     var agora = agoraChave === chaveSerie(s);
     var festa = !!s.ancora;
     return '<a class="serie' + (festa ? ' festa' : '') + (agora ? ' agora' : '') + '" href="' + linkSerie(f, s) + '">' +
-      '<span class="serie-cab"><span class="meta">' + esc(meses(s)) + '</span><span class="numero">' + esc(s.numero) + '</span></span>' +
+      '<span class="serie-cab"><span class="meta">Ato ' + esc(s.ato) + ' · ' + esc(meses(s)) + '</span><span class="numero">' + esc(s.numero) + '</span></span>' +
       '<h3>' + esc(s.titulo) + '</h3><p>' + esc(s.ideia_sintese) + '</p>' +
       '<span class="serie-pe"><span class="meta">' + s.ministracoes.length + ' domingos' + (s.versiculo ? ' · ' + esc(String(s.versiculo).replace(/\s*\(sugestão\)/, '')) : '') + '</span>' +
       (festa ? '<span class="selo-texto festa">' + esc(s.ancora) + '</span>' : '') +
@@ -241,10 +245,12 @@
         '<button type="button" aria-expanded="' + aberto + '" aria-controls="' + id + '">' +
         '<span class="data"><b>' + (d ? String(d.getDate()).padStart(2, '0') : '–') + '</b><span>' + (d ? MESES[d.getMonth()] : '') + '</span></span>' +
         '<span class="domingo-titulo"><b>' + esc(m.titulo) + '</b><span>' + esc(m.afirmacao) + '</span>' +
+        (m.data_especial ? '<em class="selo-texto festa">' + esc(m.data_especial) + '</em>' : '') +
         (ehProx ? '<em class="selo-texto">próximo domingo</em>' : '') + '</span>' +
         '<span class="mais" aria-hidden="true">' + (aberto ? '–' : '+') + '</span></button>' +
         '<div class="detalhe" id="' + id + '"' + (aberto ? '' : ' hidden') + '>' +
-        (m.texto_base ? '<p class="texto-base">Texto-base: ' + esc(m.texto_base) + '</p>' : '') +
+        (m.texto_base ? '<p class="texto-base">Texto-base: ' + esc(m.texto_base) + (m.titulo_igreja && m.titulo_igreja !== m.titulo ? ' · Na igreja: “' + esc(m.titulo_igreja) + '”' : '') + '</p>' : '') +
+        (m.pergunta ? '<div class="caixa catecismo"><span class="folks">a pergunta do domingo</span><b>' + esc(m.pergunta) + '</b><span>' + esc(m.resposta) + '</span></div>' : '') +
         '<div class="eixos-domingo">' + eixoBloco('crê', m.cre) + eixoBloco('faz', m.faz) + eixoBloco('ama', m.ama) + '</div>' +
         (m.conexao_cristologica ? '<div class="caixa jesus"><span class="folks">aponta para Jesus</span><span>' + esc(m.conexao_cristologica) + '</span></div>' : '') +
         (m.para_casa ? '<div class="caixa casa"><span class="folks">para casa</span><span>' + esc(m.para_casa) + '</span></div>' : '') +
@@ -257,7 +263,7 @@
       '<div class="largura"><a class="voltar" href="' + linkFaixa(f) + '">← ' + esc(f.nome) + '</a>' +
       '<div class="serie-hero-grade" style="margin-top:16px"><div class="serie-hero-texto">' +
       '<div class="serie-info"><span class="pilula-serie"><b>' + esc(s.numero) + '</b>série ' + esc(s.numero) + (anos(f).length > 1 ? ' · ano ' + esc(s.ano) : '') + '</span>' +
-      '<span>' + esc(f.nome) + ' · ' + esc(periodo(s)) + ' · ' + s.ministracoes.length + ' domingos</span>' +
+      '<span>' + esc(f.nome) + ' · Ato ' + esc(s.ato) + ' · ' + esc(periodo(s)) + ' · ' + s.ministracoes.length + ' domingos</span>' +
       (s.ancora ? '<span class="selo-texto festa">' + esc(s.ancora) + '</span>' : '') + '</div>' +
       '<h1>' + esc(s.titulo) + '</h1>' +
       '<p class="frase">' + esc(s.ideia_sintese) + '</p>' +
@@ -316,7 +322,7 @@
     main.innerHTML = html;
     montarMenu(f ? f.id : null);
     fecharMenu();
-    document.title = (s ? s.titulo + ' · ' + f.nome + ' · ' : f ? f.nome + ' · ' : '') + 'Currículo SuperKids 2027–2028';
+    document.title = (s ? s.titulo + ' · ' + f.nome + ' · ' : f ? f.nome + ' · ' : '') + 'A Grande História da Bíblia · SuperKids';
     window.scrollTo(0, 0);
   }
 
@@ -339,7 +345,7 @@
   });
   window.addEventListener('hashchange', render);
 
-  fetch('curriculo.json', { cache: 'no-cache' })
+  fetch('grande-historia.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (j) { dados = j; render(); })
     .catch(function () {
